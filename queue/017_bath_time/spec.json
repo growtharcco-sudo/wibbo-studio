@@ -1,0 +1,331 @@
+{
+ "id": "017_bath_time",
+ "style": "tries",
+ "series": "Wibbo Tries",
+ "voices": {
+  "wibbo": {
+   "voice": "am_fenrir",
+   "speed": 0.95,
+   "fx": "rubberband=pitch=1.35:formant=shifted:pitchq=quality",
+   "polish": true
+  },
+  "narrator": {
+   "voice": "af_heart",
+   "speed": 0.95
+  },
+  "duck": {
+   "voice": "af_bella",
+   "speed": 0.9,
+   "fx": "rubberband=pitch=1.6:formant=shifted:pitchq=quality"
+  }
+ },
+ "keywords": [
+  "bath time",
+  "soap",
+  "skin",
+  "funny kids"
+ ],
+ "phrases": [
+  {
+   "by": "wibbo",
+   "pause": 0.3,
+   "say": "Bath time! Where's my soap?"
+  },
+  {
+   "by": "wibbo",
+   "pause": 0.3,
+   "say": "I'll put soap on my antenna! A soap hat!"
+  },
+  {
+   "by": "narrator",
+   "pause": 1.0,
+   "say": "No, Wibbo!",
+   "speed": 0.9
+  },
+  {
+   "by": "duck",
+   "pause": 0.1,
+   "say": "Quack!"
+  },
+  {
+   "by": "narrator",
+   "pause": 0.1,
+   "say": "Soap is for washing, not for hats!"
+  },
+  {
+   "by": "wibbo",
+   "pause": 0.5,
+   "say": "Okay! I'll hold it way up high!"
+  },
+  {
+   "by": "narrator",
+   "pause": 0.6,
+   "say": "No, Wibbo!",
+   "speed": 0.9
+  },
+  {
+   "by": "narrator",
+   "pause": 0.4,
+   "say": "Bath time is with a grown-up. Soap and water wash your skin."
+  },
+  {
+   "by": "narrator",
+   "pause": 0.5,
+   "say": "Did you know? Your skin is your body's biggest organ!"
+  },
+  {
+   "by": "wibbo",
+   "pause": 0.6,
+   "say": "Wow! Squeaky clean!"
+  },
+  {
+   "by": "duck",
+   "pause": 0.2,
+   "say": "Quack quack!"
+  },
+  {
+   "by": "narrator",
+   "pause": 0.2,
+   "say": "Do you like bath time?"
+  },
+  {
+   "by": "wibbo",
+   "pause": 0.7,
+   "say": "See you next time!"
+  }
+ ],
+ "scenes": [
+  {
+   "kind": "hook",
+   "until": 1,
+   "els": [
+    {
+     "t": "act",
+     "at": -1,
+     "do": "intro",
+     "hold": "soap"
+    },
+    {
+     "t": "cap",
+     "at": -1,
+     "text": "Bath time!",
+     "big": true,
+     "to": "end"
+    }
+   ]
+  },
+  {
+   "kind": "wrong",
+   "until": 2,
+   "els": [
+    {
+     "t": "act",
+     "at": 1,
+     "do": "antenna"
+    },
+    {
+     "t": "sfx",
+     "at": 1,
+     "name": "wrong_antenna"
+    },
+    {
+     "t": "cap",
+     "at": 1,
+     "text": "A soap|HAT?",
+     "big": false,
+     "to": "end"
+    }
+   ]
+  },
+  {
+   "kind": "no",
+   "until": 5,
+   "els": [
+    {
+     "t": "stamp",
+     "at": 2
+    },
+    {
+     "t": "act",
+     "at": 2,
+     "do": "no",
+     "recover": {
+      "at": 4
+     }
+    },
+    {
+     "t": "sfx",
+     "at": 2,
+     "name": "no"
+    },
+    {
+     "t": "cap",
+     "at": 4,
+     "text": "Soap is for|WASHING!",
+     "big": false,
+     "to": "end"
+    }
+   ]
+  },
+  {
+   "kind": "wrong",
+   "until": 6,
+   "els": [
+    {
+     "t": "act",
+     "at": 5,
+     "do": "upside"
+    },
+    {
+     "t": "sfx",
+     "at": 5,
+     "name": "wrong_upside"
+    },
+    {
+     "t": "cap",
+     "at": 5,
+     "text": "Up|HIGH?",
+     "big": false,
+     "to": "end"
+    }
+   ]
+  },
+  {
+   "kind": "no",
+   "until": 7,
+   "els": [
+    {
+     "t": "stamp",
+     "at": 6
+    },
+    {
+     "t": "act",
+     "at": 6,
+     "do": "no"
+    },
+    {
+     "t": "sfx",
+     "at": 6,
+     "name": "no"
+    }
+   ]
+  },
+  {
+   "kind": "lesson",
+   "until": 9,
+   "els": [
+    {
+     "t": "act",
+     "at": 7,
+     "do": "lesson"
+    },
+    {
+     "t": "callout",
+     "at": 7,
+     "icon": "soap",
+     "delay2": 0.3
+    },
+    {
+     "t": "cap",
+     "at": 7,
+     "text": "Wash your|SKIN!",
+     "big": true,
+     "to": 8
+    },
+    {
+     "t": "cap",
+     "at": 8,
+     "text": "Skin is the|BIGGEST!",
+     "big": true,
+     "to": "end"
+    }
+   ]
+  },
+  {
+   "kind": "cheer",
+   "until": 11,
+   "els": [
+    {
+     "t": "act",
+     "at": 9,
+     "do": "cheer",
+     "sparkle": true
+    },
+    {
+     "t": "sfx",
+     "at": 9,
+     "delay": -0.15,
+     "name": "sparkle"
+    },
+    {
+     "t": "cap",
+     "at": 9,
+     "text": "Squeaky|CLEAN!",
+     "big": true,
+     "to": "end"
+    }
+   ]
+  },
+  {
+   "kind": "ask",
+   "until": 12,
+   "els": [
+    {
+     "t": "act",
+     "at": 11,
+     "do": "smile"
+    },
+    {
+     "t": "sfx",
+     "at": 11,
+     "delay": -0.1,
+     "name": "question"
+    },
+    {
+     "t": "cap",
+     "at": 11,
+     "text": "Do YOU like|bath time?",
+     "big": true,
+     "to": "end"
+    }
+   ]
+  },
+  {
+   "kind": "ending",
+   "until": "end",
+   "els": [
+    {
+     "t": "end",
+     "at": 12,
+     "delay": -0.5
+    },
+    {
+     "t": "sfx",
+     "at": 12,
+     "delay": -0.5,
+     "name": "end"
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "title": "Wibbo takes|a bath?",
+  "icon": "soap"
+ },
+ "sources": [
+  {
+   "fact": "Skin is our largest organ",
+   "url": "https://kidshealth.org/RadyChildrens/en/kids/skin.html",
+   "fetched": "2026-12-02"
+  }
+ ],
+ "math": [],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-02T18:30:00+05:30",
+  "instagram_caption": "Bath time! Wibbo made a soap hat, then held the soap way up high. No, Wibbo!\n\nBath time is with a grown-up, and soap and water wash your skin. Fun fact: your skin is your body's biggest organ!\n\nSilly Wibbo. Smart kids.\n\nWhat is YOUR favorite bath toy?\n\n#wibbo #kidslearning #bathtime #skin #funnykids",
+  "youtube_title": "Wibbo Makes a Soap Hat?! No, Wibbo!",
+  "youtube_description": "It's bath time and Wibbo puts the soap everywhere but the right place! Bath time is with a grown-up, and soap and water wash your skin. Fun fact: your skin is your body's biggest organ.\n\nSources:\n• Nemours KidsHealth, \"Hair, Skin, & Nails\" (fetched Dec 2, 2026)\n\nWibbo: silly Wibbo, smart kids. Instagram: @hellowibbo\n\n#Wibbo #BathTime #Shorts",
+  "made_for_kids": true
+ }
+}

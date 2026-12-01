@@ -1,0 +1,133 @@
+{
+ "id": "017_bath_time",
+ "style": "tries",
+ "series": "Wibbo Tries",
+ "keywords": [
+  "bath time",
+  "soap",
+  "skin",
+  "funny kids"
+ ],
+ "beats": [
+  {
+   "by": "wibbo",
+   "say": "Bath time! Where's my soap?",
+   "cap": "Bath time!",
+   "show": {
+    "kind": "hook",
+    "hold": "soap"
+   }
+  },
+  {
+   "by": "wibbo",
+   "say": "I'll put soap on my antenna! A soap hat!",
+   "cap": "A soap|HAT?",
+   "pause": 0.3,
+   "show": {
+    "kind": "wrong",
+    "how": "antenna"
+   }
+  },
+  {
+   "say": "No, Wibbo!",
+   "pause": 1.0,
+   "show": {
+    "kind": "no"
+   },
+   "speed": 0.9
+  },
+  {
+   "by": "duck",
+   "say": "Quack!",
+   "pause": 0.1
+  },
+  {
+   "say": "Soap is for washing, not for hats!",
+   "cap": "Soap is for|WASHING!",
+   "pause": 0.1
+  },
+  {
+   "by": "wibbo",
+   "say": "Okay! I'll hold it way up high!",
+   "cap": "Up|HIGH?",
+   "pause": 0.5,
+   "show": {
+    "kind": "wrong",
+    "how": "upside"
+   }
+  },
+  {
+   "say": "No, Wibbo!",
+   "pause": 0.6,
+   "show": {
+    "kind": "no"
+   },
+   "speed": 0.9
+  },
+  {
+   "say": "Bath time is with a grown-up. Soap and water wash your skin.",
+   "cap": "Wash your|SKIN!",
+   "pause": 0.4,
+   "show": {
+    "kind": "lesson",
+    "icon": "soap"
+   }
+  },
+  {
+   "say": "Did you know? Your skin is your body's biggest organ!",
+   "cap": "Skin is the|BIGGEST!",
+   "pause": 0.5
+  },
+  {
+   "by": "wibbo",
+   "say": "Wow! Squeaky clean!",
+   "cap": "Squeaky|CLEAN!",
+   "pause": 0.6,
+   "show": {
+    "kind": "cheer",
+    "sparkle": true
+   }
+  },
+  {
+   "by": "duck",
+   "say": "Quack quack!",
+   "pause": 0.2
+  },
+  {
+   "say": "Do you like bath time?",
+   "cap": "Do YOU like|bath time?",
+   "pause": 0.2,
+   "show": {
+    "kind": "ask"
+   }
+  },
+  {
+   "by": "wibbo",
+   "say": "See you next time!",
+   "pause": 0.7,
+   "show": {
+    "kind": "ending"
+   }
+  }
+ ],
+ "cover": {
+  "title": "Wibbo takes|a bath?",
+  "icon": "soap"
+ },
+ "sources": [
+  {
+   "fact": "Skin is our largest organ",
+   "url": "https://kidshealth.org/RadyChildrens/en/kids/skin.html",
+   "fetched": "2026-12-02"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-02T18:30:00+05:30",
+  "instagram_caption": "Bath time! Wibbo made a soap hat, then held the soap way up high. No, Wibbo!\n\nBath time is with a grown-up, and soap and water wash your skin. Fun fact: your skin is your body's biggest organ!\n\nSilly Wibbo. Smart kids.\n\nWhat is YOUR favorite bath toy?\n\n#wibbo #kidslearning #bathtime #skin #funnykids",
+  "youtube_title": "Wibbo Makes a Soap Hat?! No, Wibbo!",
+  "youtube_description": "It's bath time and Wibbo puts the soap everywhere but the right place! Bath time is with a grown-up, and soap and water wash your skin. Fun fact: your skin is your body's biggest organ.\n\nSources:\n• Nemours KidsHealth, \"Hair, Skin, & Nails\" (fetched Dec 2, 2026)\n\nWibbo: silly Wibbo, smart kids. Instagram: @hellowibbo\n\n#Wibbo #BathTime #Shorts",
+  "made_for_kids": true
+ },
+ "math": []
+}
