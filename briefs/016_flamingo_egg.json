@@ -1,0 +1,170 @@
+{
+ "id": "016_flamingo_egg",
+ "style": "mystery",
+ "series": "Mystery Egg",
+ "keywords": [
+  "mystery egg",
+  "guessing game",
+  "flamingo",
+  "funny kids"
+ ],
+ "beats": [
+  {
+   "by": "wibbo",
+   "say": "Ooh! A mystery egg! What's inside?",
+   "cap": "What's inside|the egg?",
+   "show": {
+    "kind": "hook",
+    "inside": "flamingochick"
+   }
+  },
+  {
+   "hold": 0.7,
+   "pause": 0.3,
+   "show": {
+    "kind": "crack",
+    "sound": "Tap!"
+   }
+  },
+  {
+   "by": "wibbo",
+   "say": "I know! It's a big pink heart!",
+   "cap": "A pink heart?",
+   "pause": 0.2,
+   "show": {
+    "kind": "guess",
+    "icon": "heart"
+   }
+  },
+  {
+   "say": "No, Wibbo!",
+   "pause": 0.4,
+   "show": {
+    "kind": "no"
+   }
+  },
+  {
+   "hold": 0.3,
+   "pause": 0.6,
+   "show": {
+    "kind": "crack",
+    "sound": "Tap!"
+   }
+  },
+  {
+   "by": "wibbo",
+   "say": "Aha! It's a carrot!",
+   "cap": "A carrot?",
+   "pause": 0.5,
+   "show": {
+    "kind": "guess",
+    "icon": "carrot"
+   }
+  },
+  {
+   "say": "No, Wibbo!",
+   "pause": 0.4,
+   "show": {
+    "kind": "no"
+   }
+  },
+  {
+   "say": "What do you think it is?",
+   "cap": "What do YOU think?",
+   "pause": 0.5,
+   "show": {
+    "kind": "ask"
+   }
+  },
+  {
+   "say": "Three!",
+   "pause": 0.5,
+   "show": {
+    "kind": "countdown"
+   },
+   "speed": 1.0
+  },
+  {
+   "say": "Two!",
+   "pause": 0.5,
+   "speed": 1.0
+  },
+  {
+   "say": "One!",
+   "pause": 0.5,
+   "speed": 1.0
+  },
+  {
+   "say": "It's a baby flamingo!",
+   "cap": "A baby|FLAMINGO!",
+   "pause": 0.6,
+   "show": {
+    "kind": "hatch"
+   }
+  },
+  {
+   "by": "wibbo",
+   "say": "A flamingo! Oh no, it's not pink! It's broken!",
+   "cap": "Is it|BROKEN?",
+   "pause": 0.3,
+   "show": {
+    "kind": "cheer"
+   }
+  },
+  {
+   "say": "No, Wibbo!",
+   "pause": 0.4,
+   "show": {
+    "kind": "no",
+    "head": true
+   },
+   "speed": 0.9
+  },
+  {
+   "say": "Baby flamingos are gray and fluffy!",
+   "cap": "Babies are|GRAY!",
+   "pause": 0.3,
+   "show": {
+    "kind": "lesson",
+    "icon": "flamingochick"
+   }
+  },
+  {
+   "say": "They turn pink from the food they eat!",
+   "cap": "Pink from|their FOOD!",
+   "pause": 0.3,
+   "show": {
+    "kind": "lesson",
+    "icon": "flamingo"
+   }
+  },
+  {
+   "by": "wibbo",
+   "say": "See you next time!",
+   "pause": 0.7,
+   "show": {
+    "kind": "ending"
+   }
+  }
+ ],
+ "cover": {
+  "title": "Guess what's|inside!",
+  "icon": "egg"
+ },
+ "sources": [
+  {
+   "fact": "Flamingo chicks hatch with white-gray downy feathers; flamingos get their pink color from carotenoid pigments in the algae and brine shrimp they eat",
+   "url": "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts",
+   "fetched": "2026-12-02"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-02T08:00:00+05:30",
+  "instagram_caption": "Wibbo found a mystery egg! Is it a pink heart? A carrot? No, Wibbo!\n\nIt's a baby flamingo, and it's gray, not broken! Flamingos turn pink from the food they eat.\n\nSilly Wibbo. Smart kids.\n\nWhat is YOUR favorite pink thing?\n\n#wibbo #kidslearning #guessinggame #flamingo #funnykids",
+  "youtube_title": "A Heart? A Carrot? What's in This Egg? No, Wibbo!",
+  "youtube_description": "Wibbo finds a mystery egg and guesses a pink heart, then a carrot. Count down with us to see what really hatches! Baby flamingos are gray and fluffy, and they turn pink from the food they eat.\n\nSources:\n• Smithsonian's National Zoo, \"Why Are Flamingos Pink? And Other Flamingo Facts\" (fetched Dec 2, 2026)\n\nWibbo: silly Wibbo, smart kids. Instagram: @hellowibbo\n\n#Wibbo #MysteryEgg #Shorts",
+  "made_for_kids": true
+ },
+ "math": []
+}
