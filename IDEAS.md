@@ -8,7 +8,8 @@ New icons needed are noted; add them once to `ICONS` (props.js and kit.py).
 - [ ] (on hold) Washing hands: skipped, the scrub-at-hands scene looked like washing his body
 - [x] Drinking water: antenna, upside down; water and milk are the best drinks, NHS (005_drinking_water)
 - [x] Sneezing: sneezes on the mirror; sneeze into your elbow (CDC) (needs a tissue icon) (009_sneeze_elbow)
-- [ ] Bath time: puts socks on before the bath (sock); clothes off, then bath
+- [x] Washing fruit: apple for his antenna, eats it upside down; rub it under running water, no soap needed, FDA (019_wash_apple)
+- [x] Bath time: soap hat, soap up high; bath time with a grown-up, skin is your biggest organ, KidsHealth (017_bath_time)
 - [x] Combing hair: combs his antenna, comb crown; comb gently, hair grows faster in summer, KidsHealth (015_comb_hair)
 - [x] Bedtime: book upside down, book hat; Brush, Book, Bed, AAP (007_brush_book_bed)
 - [x] Snack time: banana on his antenna, eats the peel; peel first, bananas grow in hands, one is a finger, Britannica (011_banana_hands)
@@ -23,3 +24,5 @@ New icons needed are noted; add them once to `ICONS` (props.js and kit.py).
 - [x] Crocodile egg: guesses a flower and a tree; baby crocodiles call from inside the egg, Nat Geo (012_crocodile_egg)
 - [x] Platypus egg: guesses a cup and a little car; a mammal that lays eggs, babies drink milk, San Diego Zoo (014_platypus_egg)
 - [x] Ostrich egg: guesses a ball; the biggest egg of any living bird (needs an ostrich icon) (010_ostrich_egg)
+- [x] Flamingo egg: guesses a pink heart and a carrot; chicks are gray, pink comes from food, Smithsonian's National Zoo (016_flamingo_egg) (adds flamingo, flamingochick icons)
+- [x] Owl egg: guesses the moon and a star; a baby owl is an owlet, most owls hunt at night, Nat Geo (018_owl_egg) (adds owl icon)

@@ -1,0 +1,348 @@
+{
+ "id": "019_wash_apple",
+ "style": "tries",
+ "series": "Wibbo Tries",
+ "voices": {
+  "wibbo": {
+   "voice": "am_fenrir",
+   "speed": 0.95,
+   "fx": "rubberband=pitch=1.35:formant=shifted:pitchq=quality",
+   "polish": true
+  },
+  "narrator": {
+   "voice": "af_heart",
+   "speed": 0.95
+  },
+  "duck": {
+   "voice": "af_bella",
+   "speed": 0.9,
+   "fx": "rubberband=pitch=1.6:formant=shifted:pitchq=quality"
+  }
+ },
+ "keywords": [
+  "washing fruit",
+  "apple",
+  "healthy habits",
+  "funny kids"
+ ],
+ "phrases": [
+  {
+   "by": "wibbo",
+   "pause": 0.3,
+   "say": "Yum! A shiny apple!"
+  },
+  {
+   "by": "wibbo",
+   "pause": 0.3,
+   "say": "My antenna wants a bite!"
+  },
+  {
+   "by": "narrator",
+   "pause": 1.0,
+   "say": "No, Wibbo!",
+   "speed": 0.9
+  },
+  {
+   "by": "duck",
+   "pause": 0.1,
+   "say": "Quack!"
+  },
+  {
+   "by": "narrator",
+   "pause": 0.1,
+   "say": "Antennas don't eat apples!"
+  },
+  {
+   "by": "wibbo",
+   "pause": 0.5,
+   "say": "Okay! I'll eat it upside down!"
+  },
+  {
+   "by": "narrator",
+   "pause": 0.6,
+   "say": "No, Wibbo!",
+   "speed": 0.9
+  },
+  {
+   "by": "narrator",
+   "pause": 0.4,
+   "say": "First, wash your apple!"
+  },
+  {
+   "by": "narrator",
+   "pause": 0.5,
+   "say": "Rub it under running water. No soap needed!"
+  },
+  {
+   "by": "wibbo",
+   "pause": 0.6,
+   "say": "Clean and crunchy! Yum!"
+  },
+  {
+   "by": "duck",
+   "pause": 0.2,
+   "say": "Quack quack!"
+  },
+  {
+   "by": "narrator",
+   "pause": 0.2,
+   "say": "Did you wash your fruit today?"
+  },
+  {
+   "by": "wibbo",
+   "pause": 0.7,
+   "say": "See you next time!"
+  }
+ ],
+ "scenes": [
+  {
+   "kind": "hook",
+   "until": 1,
+   "els": [
+    {
+     "t": "act",
+     "at": -1,
+     "do": "intro",
+     "hold": "apple"
+    },
+    {
+     "t": "cap",
+     "at": -1,
+     "text": "A shiny|apple!",
+     "big": true,
+     "to": "end"
+    }
+   ]
+  },
+  {
+   "kind": "wrong",
+   "until": 2,
+   "els": [
+    {
+     "t": "act",
+     "at": 1,
+     "do": "antenna"
+    },
+    {
+     "t": "sfx",
+     "at": 1,
+     "name": "wrong_antenna"
+    },
+    {
+     "t": "cap",
+     "at": 1,
+     "text": "Antenna|snack?",
+     "big": false,
+     "to": "end"
+    }
+   ]
+  },
+  {
+   "kind": "no",
+   "until": 5,
+   "els": [
+    {
+     "t": "stamp",
+     "at": 2
+    },
+    {
+     "t": "act",
+     "at": 2,
+     "do": "no",
+     "recover": {
+      "at": 4
+     }
+    },
+    {
+     "t": "sfx",
+     "at": 2,
+     "name": "no"
+    },
+    {
+     "t": "cap",
+     "at": 4,
+     "text": "Antennas don't|EAT!",
+     "big": false,
+     "to": "end"
+    }
+   ]
+  },
+  {
+   "kind": "wrong",
+   "until": 6,
+   "els": [
+    {
+     "t": "act",
+     "at": 5,
+     "do": "upside"
+    },
+    {
+     "t": "sfx",
+     "at": 5,
+     "name": "wrong_upside"
+    },
+    {
+     "t": "cap",
+     "at": 5,
+     "text": "UPSIDE|down?",
+     "big": false,
+     "to": "end"
+    }
+   ]
+  },
+  {
+   "kind": "no",
+   "until": 7,
+   "els": [
+    {
+     "t": "stamp",
+     "at": 6
+    },
+    {
+     "t": "act",
+     "at": 6,
+     "do": "no"
+    },
+    {
+     "t": "sfx",
+     "at": 6,
+     "name": "no"
+    }
+   ]
+  },
+  {
+   "kind": "lesson",
+   "until": 8,
+   "els": [
+    {
+     "t": "act",
+     "at": 7,
+     "do": "lesson"
+    },
+    {
+     "t": "callout",
+     "at": 7,
+     "icon": "apple",
+     "delay2": 0.3
+    },
+    {
+     "t": "cap",
+     "at": 7,
+     "text": "WASH it|first!",
+     "big": true,
+     "to": "end"
+    }
+   ]
+  },
+  {
+   "kind": "lesson",
+   "until": 9,
+   "els": [
+    {
+     "t": "act",
+     "at": 8,
+     "do": "lesson"
+    },
+    {
+     "t": "callout",
+     "at": 8,
+     "icon": "cup",
+     "delay2": 0.3
+    },
+    {
+     "t": "cap",
+     "at": 8,
+     "text": "Water, no|SOAP!",
+     "big": true,
+     "to": "end"
+    }
+   ]
+  },
+  {
+   "kind": "cheer",
+   "until": 11,
+   "els": [
+    {
+     "t": "act",
+     "at": 9,
+     "do": "cheer",
+     "sparkle": true
+    },
+    {
+     "t": "sfx",
+     "at": 9,
+     "delay": -0.15,
+     "name": "sparkle"
+    },
+    {
+     "t": "cap",
+     "at": 9,
+     "text": "Clean and|CRUNCHY!",
+     "big": true,
+     "to": "end"
+    }
+   ]
+  },
+  {
+   "kind": "ask",
+   "until": 12,
+   "els": [
+    {
+     "t": "act",
+     "at": 11,
+     "do": "smile"
+    },
+    {
+     "t": "sfx",
+     "at": 11,
+     "delay": -0.1,
+     "name": "question"
+    },
+    {
+     "t": "cap",
+     "at": 11,
+     "text": "Did YOU wash|your fruit?",
+     "big": true,
+     "to": "end"
+    }
+   ]
+  },
+  {
+   "kind": "ending",
+   "until": "end",
+   "els": [
+    {
+     "t": "end",
+     "at": 12,
+     "delay": -0.5
+    },
+    {
+     "t": "sfx",
+     "at": 12,
+     "delay": -0.5,
+     "name": "end"
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "title": "Wibbo's|apple snack?",
+  "icon": "apple"
+ },
+ "sources": [
+  {
+   "fact": "Gently rub produce while holding under plain running water; there's no need to use soap or a produce wash",
+   "url": "https://www.fda.gov/consumers/consumer-updates/7-tips-cleaning-fruits-vegetables",
+   "fetched": "2026-12-02"
+  }
+ ],
+ "math": [],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-03T18:30:00+05:30",
+  "instagram_caption": "Yum, an apple! Wibbo fed it to his antenna, then tried to eat it upside down. No, Wibbo!\n\nWash fruit first: rub it gently under running water. No soap needed!\n\nSilly Wibbo. Smart kids.\n\nWhat fruit do YOU like to wash and eat?\n\n#wibbo #kidslearning #healthyhabits #apple #funnykids",
+  "youtube_title": "Wibbo Feeds His Antenna an Apple?! No, Wibbo!",
+  "youtube_description": "Wibbo has a shiny apple and gets snack time all wrong! Wash your fruit first: rub it gently under running water. No soap needed.\n\nSources:\n• U.S. Food and Drug Administration, \"7 Tips for Cleaning Fruits, Vegetables\" (fetched Dec 2, 2026)\n\nWibbo: silly Wibbo, smart kids. Instagram: @hellowibbo\n\n#Wibbo #HealthyHabits #Shorts",
+  "made_for_kids": true
+ }
+}

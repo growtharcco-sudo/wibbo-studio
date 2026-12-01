@@ -1,0 +1,137 @@
+{
+ "id": "019_wash_apple",
+ "style": "tries",
+ "series": "Wibbo Tries",
+ "keywords": [
+  "washing fruit",
+  "apple",
+  "healthy habits",
+  "funny kids"
+ ],
+ "beats": [
+  {
+   "by": "wibbo",
+   "say": "Yum! A shiny apple!",
+   "cap": "A shiny|apple!",
+   "show": {
+    "kind": "hook",
+    "hold": "apple"
+   }
+  },
+  {
+   "by": "wibbo",
+   "say": "My antenna wants a bite!",
+   "cap": "Antenna|snack?",
+   "pause": 0.3,
+   "show": {
+    "kind": "wrong",
+    "how": "antenna"
+   }
+  },
+  {
+   "say": "No, Wibbo!",
+   "pause": 1.0,
+   "show": {
+    "kind": "no"
+   },
+   "speed": 0.9
+  },
+  {
+   "by": "duck",
+   "say": "Quack!",
+   "pause": 0.1
+  },
+  {
+   "say": "Antennas don't eat apples!",
+   "cap": "Antennas don't|EAT!",
+   "pause": 0.1
+  },
+  {
+   "by": "wibbo",
+   "say": "Okay! I'll eat it upside down!",
+   "cap": "UPSIDE|down?",
+   "pause": 0.5,
+   "show": {
+    "kind": "wrong",
+    "how": "upside"
+   }
+  },
+  {
+   "say": "No, Wibbo!",
+   "pause": 0.6,
+   "show": {
+    "kind": "no"
+   },
+   "speed": 0.9
+  },
+  {
+   "say": "First, wash your apple!",
+   "cap": "WASH it|first!",
+   "pause": 0.4,
+   "show": {
+    "kind": "lesson",
+    "icon": "apple"
+   }
+  },
+  {
+   "say": "Rub it under running water. No soap needed!",
+   "cap": "Water, no|SOAP!",
+   "pause": 0.5,
+   "show": {
+    "kind": "lesson",
+    "icon": "cup"
+   }
+  },
+  {
+   "by": "wibbo",
+   "say": "Clean and crunchy! Yum!",
+   "cap": "Clean and|CRUNCHY!",
+   "pause": 0.6,
+   "show": {
+    "kind": "cheer",
+    "sparkle": true
+   }
+  },
+  {
+   "by": "duck",
+   "say": "Quack quack!",
+   "pause": 0.2
+  },
+  {
+   "say": "Did you wash your fruit today?",
+   "cap": "Did YOU wash|your fruit?",
+   "pause": 0.2,
+   "show": {
+    "kind": "ask"
+   }
+  },
+  {
+   "by": "wibbo",
+   "say": "See you next time!",
+   "pause": 0.7,
+   "show": {
+    "kind": "ending"
+   }
+  }
+ ],
+ "cover": {
+  "title": "Wibbo's|apple snack?",
+  "icon": "apple"
+ },
+ "sources": [
+  {
+   "fact": "Gently rub produce while holding under plain running water; there's no need to use soap or a produce wash",
+   "url": "https://www.fda.gov/consumers/consumer-updates/7-tips-cleaning-fruits-vegetables",
+   "fetched": "2026-12-02"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-03T18:30:00+05:30",
+  "instagram_caption": "Yum, an apple! Wibbo fed it to his antenna, then tried to eat it upside down. No, Wibbo!\n\nWash fruit first: rub it gently under running water. No soap needed!\n\nSilly Wibbo. Smart kids.\n\nWhat fruit do YOU like to wash and eat?\n\n#wibbo #kidslearning #healthyhabits #apple #funnykids",
+  "youtube_title": "Wibbo Feeds His Antenna an Apple?! No, Wibbo!",
+  "youtube_description": "Wibbo has a shiny apple and gets snack time all wrong! Wash your fruit first: rub it gently under running water. No soap needed.\n\nSources:\n• U.S. Food and Drug Administration, \"7 Tips for Cleaning Fruits, Vegetables\" (fetched Dec 2, 2026)\n\nWibbo: silly Wibbo, smart kids. Instagram: @hellowibbo\n\n#Wibbo #HealthyHabits #Shorts",
+  "made_for_kids": true
+ },
+ "math": []
+}
