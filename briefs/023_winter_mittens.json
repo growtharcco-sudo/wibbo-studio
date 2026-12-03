@@ -1,0 +1,136 @@
+{
+ "id": "023_winter_mittens",
+ "style": "tries",
+ "series": "Wibbo Tries",
+ "keywords": [
+  "winter",
+  "mittens",
+  "cold weather",
+  "funny kids"
+ ],
+ "beats": [
+  {
+   "by": "wibbo",
+   "say": "Brrr! Time to play in the cold!",
+   "cap": "Brrr! It's|COLD!",
+   "show": {
+    "kind": "hook",
+    "hold": "mitten"
+   }
+  },
+  {
+   "by": "wibbo",
+   "say": "A mitten for my antenna!",
+   "cap": "Antenna|mitten?",
+   "pause": 0.3,
+   "show": {
+    "kind": "wrong",
+    "how": "antenna"
+   }
+  },
+  {
+   "say": "No, Wibbo!",
+   "pause": 1.0,
+   "show": {
+    "kind": "no"
+   },
+   "speed": 0.9
+  },
+  {
+   "by": "duck",
+   "say": "Quack!",
+   "pause": 0.1
+  },
+  {
+   "say": "Antennas don't need mittens!",
+   "cap": "Not your|ANTENNA!",
+   "pause": 0.1
+  },
+  {
+   "by": "wibbo",
+   "say": "Okay! It's a mitten hat!",
+   "cap": "A mitten|HAT?",
+   "pause": 0.5,
+   "show": {
+    "kind": "wrong",
+    "how": "upside"
+   }
+  },
+  {
+   "say": "No, Wibbo!",
+   "pause": 0.6,
+   "show": {
+    "kind": "no"
+   },
+   "speed": 0.9
+  },
+  {
+   "say": "Mittens go on your hands!",
+   "cap": "Mittens on|your HANDS!",
+   "pause": 0.4,
+   "show": {
+    "kind": "lesson",
+    "icon": "mitten"
+   }
+  },
+  {
+   "say": "Wear a hat and boots, and lots of thin layers!",
+   "cap": "Hat, boots,|LAYERS!",
+   "pause": 0.5,
+   "show": {
+    "kind": "lesson"
+   }
+  },
+  {
+   "by": "wibbo",
+   "say": "Warm and cozy! Let's play!",
+   "cap": "Warm and|COZY!",
+   "pause": 0.6,
+   "show": {
+    "kind": "cheer",
+    "sparkle": true
+   }
+  },
+  {
+   "by": "duck",
+   "say": "Quack quack!",
+   "pause": 0.2
+  },
+  {
+   "say": "What do you wear when it's cold?",
+   "cap": "What do YOU|wear?",
+   "pause": 0.2,
+   "show": {
+    "kind": "ask"
+   }
+  },
+  {
+   "by": "wibbo",
+   "say": "See you next time!",
+   "pause": 0.7,
+   "show": {
+    "kind": "ending"
+   }
+  }
+ ],
+ "cover": {
+  "title": "A mitten|for Wibbo?",
+  "icon": "mitten"
+ },
+ "sources": [
+  {
+   "fact": "Wearing several thin layers will help keep kids warm and dry. Insulated boots, mittens or gloves, and a hat are essential.",
+   "url": "https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Winter-Safety.aspx",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-05T18:30:00+05:30",
+  "instagram_caption": "Brrr! Wibbo put a mitten on his antenna, then wore it as a hat. No, Wibbo!\n\nMittens go on your hands. To play out in the cold, wear a hat, boots and lots of thin layers.\n\nSilly Wibbo. Smart kids.\n\nWhat do YOU wear when it is cold outside?\n\n#wibbo #kidslearning #winter #mittens #funnykids",
+  "youtube_title": "A Mitten for His Antenna?! No, Wibbo!",
+  "youtube_description": "Wibbo gets ready to play in the cold and gets his mitten all wrong! Mittens go on your hands, and several thin layers, boots and a hat help keep you warm and dry.\n\nSources:\n• American Academy of Pediatrics, HealthyChildren.org, \"Playing Outside in Winter: Tips to Keep Kids Warm & Safe\" (fetched Dec 4, 2026)\n\nWibbo: silly Wibbo, smart kids. Instagram: @hellowibbo\n\n#Wibbo #Winter #Shorts",
+  "made_for_kids": true
+ },
+ "math": []
+}
