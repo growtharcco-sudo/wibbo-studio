@@ -1,0 +1,137 @@
+{
+ "id": "021_carrot_root",
+ "style": "tries",
+ "series": "Wibbo Tries",
+ "keywords": [
+  "carrots",
+  "vegetables",
+  "healthy eating",
+  "funny kids"
+ ],
+ "beats": [
+  {
+   "by": "wibbo",
+   "say": "Snack time! A crunchy carrot!",
+   "cap": "A crunchy|carrot!",
+   "show": {
+    "kind": "hook",
+    "hold": "carrot"
+   }
+  },
+  {
+   "by": "wibbo",
+   "say": "My antenna wants a carrot!",
+   "cap": "Antenna|snack?",
+   "pause": 0.3,
+   "show": {
+    "kind": "wrong",
+    "how": "antenna"
+   }
+  },
+  {
+   "say": "No, Wibbo!",
+   "pause": 1.0,
+   "show": {
+    "kind": "no"
+   },
+   "speed": 0.9
+  },
+  {
+   "by": "duck",
+   "say": "Quack!",
+   "pause": 0.1
+  },
+  {
+   "say": "Antennas don't eat carrots!",
+   "cap": "Antennas don't|EAT!",
+   "pause": 0.1
+  },
+  {
+   "by": "wibbo",
+   "say": "Carrots grow way up high, on trees!",
+   "cap": "On|TREES?",
+   "pause": 0.5,
+   "show": {
+    "kind": "wrong",
+    "how": "upside"
+   }
+  },
+  {
+   "say": "No, Wibbo!",
+   "pause": 0.6,
+   "show": {
+    "kind": "no"
+   },
+   "speed": 0.9
+  },
+  {
+   "say": "Carrots grow under the ground!",
+   "cap": "UNDER the|ground!",
+   "pause": 0.4,
+   "show": {
+    "kind": "lesson",
+    "icon": "carrot"
+   }
+  },
+  {
+   "say": "The part we eat is the root!",
+   "cap": "It's a|ROOT!",
+   "pause": 0.5,
+   "show": {
+    "kind": "lesson",
+    "icon": "carrot"
+   }
+  },
+  {
+   "by": "wibbo",
+   "say": "A root snack! Crunch crunch!",
+   "cap": "CRUNCH|crunch!",
+   "pause": 0.6,
+   "show": {
+    "kind": "cheer",
+    "sparkle": true
+   }
+  },
+  {
+   "by": "duck",
+   "say": "Quack quack!",
+   "pause": 0.2
+  },
+  {
+   "say": "What veggie did you eat today?",
+   "cap": "What veggie|did YOU eat?",
+   "pause": 0.2,
+   "show": {
+    "kind": "ask"
+   }
+  },
+  {
+   "by": "wibbo",
+   "say": "See you next time!",
+   "pause": 0.7,
+   "show": {
+    "kind": "ending"
+   }
+  }
+ ],
+ "cover": {
+  "title": "Do carrots|grow on trees?",
+  "icon": "carrot"
+ },
+ "sources": [
+  {
+   "fact": "The carrot (Daucus carota) produces an edible taproot; the edible carrot and attached roots are below the leaf rosette",
+   "url": "https://www.britannica.com/plant/carrot",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-04T18:30:00+05:30",
+  "instagram_caption": "Snack time! Wibbo fed a carrot to his antenna, then said carrots grow on trees. No, Wibbo!\n\nCarrots grow under the ground. The orange part we eat is the root!\n\nSilly Wibbo. Smart kids.\n\nWhat crunchy veggie do YOU like best?\n\n#wibbo #kidslearning #carrots #vegetables #funnykids",
+  "youtube_title": "Do Carrots Grow on Trees? No, Wibbo!",
+  "youtube_description": "Wibbo has a crunchy carrot and gets snack time all wrong! Carrots grow under the ground, and the part we eat is the root.\n\nSources:\n• Encyclopaedia Britannica, \"Carrot\" (fetched Dec 4, 2026)\n\nWibbo: silly Wibbo, smart kids. Instagram: @hellowibbo\n\n#Wibbo #Vegetables #Shorts",
+  "made_for_kids": true
+ },
+ "math": []
+}
