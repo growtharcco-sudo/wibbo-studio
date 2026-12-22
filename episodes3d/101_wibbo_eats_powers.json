@@ -1,0 +1,40 @@
+{
+ "id": "101_wibbo_eats_powers",
+ "series": "Wibbo Eats",
+ "foods": [
+  {"food": "chilli", "skin": "chilli", "word": "HOT!"},
+  {"food": "icecream", "skin": "ice", "word": "FROZEN!"},
+  {"food": "cloud", "skin": "cloud", "word": "FLOATY!"},
+  {"food": "jelly", "skin": "jelly", "word": "WOBBLY!"}
+ ],
+ "finale": {"skin": "galaxy", "word": "GALAXY!"},
+ "beats": [
+  {"id": "q0", "by": "narrator", "say": "What if Wibbo eats a hot chilli?", "cap": "What if Wibbo eats|a hot CHILLI?", "pause": 0.1},
+  {"id": "g0", "hold": 0.62, "pause": 0.02},
+  {"id": "c0", "by": "narrator", "say": "Fire Wibbo!", "pause": 0},
+  {"id": "r0", "by": "wibbo", "say": "Ooh! Too hot!", "pause": 0.08},
+  {"id": "z0", "hold": 0.95, "pause": 0},
+  {"id": "q1", "by": "narrator", "say": "A big ice cream?", "cap": "A big|ICE CREAM?", "pause": 0.1},
+  {"id": "g1", "hold": 0.62, "pause": 0.02},
+  {"id": "c1", "by": "narrator", "say": "Frozen Wibbo!", "pause": 0},
+  {"id": "r1", "by": "wibbo", "say": "So cold!", "pause": 0.08},
+  {"id": "z1", "hold": 0.95, "pause": 0},
+  {"id": "q2", "by": "narrator", "say": "A fluffy cloud?", "cap": "A fluffy CLOUD?", "pause": 0.15},
+  {"id": "g2", "hold": 0.62, "pause": 0.02},
+  {"id": "c2", "by": "narrator", "say": "Cloud Wibbo!", "pause": 0},
+  {"id": "r2", "by": "wibbo", "say": "I can fly!", "pause": 0.12},
+  {"id": "z2", "hold": 0.4, "pause": 0},
+  {"id": "q3", "by": "narrator", "say": "A wobbly jelly?", "cap": "A wobbly JELLY?", "pause": 0.15},
+  {"id": "g3", "hold": 0.62, "pause": 0.02},
+  {"id": "c3", "by": "narrator", "say": "Jelly Wibbo!", "pause": 0},
+  {"id": "r3", "by": "wibbo", "say": "Wobble, wobble, wobble!", "pause": 0.1},
+  {"id": "all", "by": "wibbo", "say": "I'll eat them all!", "cap": "I'll eat|them ALL!", "pause": 0.4},
+  {"id": "no", "by": "narrator", "say": "No, Wibbo!", "pause": 0.08},
+  {"id": "whirl", "hold": 1.25, "pause": 0.05},
+  {"id": "rumble", "hold": 0.85, "pause": 0},
+  {"id": "boom", "hold": 0.45, "pause": 0},
+  {"id": "rain", "by": "narrator", "say": "Galaxy Wibbo!", "pause": 0},
+  {"id": "ask", "by": "narrator", "say": "Which one was the funniest?", "cap": "Which one was|the FUNNIEST?", "pause": 0.75}
+ ],
+ "end_at": 26.0
+}

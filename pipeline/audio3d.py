@@ -67,8 +67,33 @@ for i in range(4):
     if i: put(fx, whoosh(.45), qs - .15, .16)
     put(fx, whoosh(.24, 900, 4200), g - .02, .22); put(fx, gulp(), g + .19, .52); put(fx, splash(), tr[i], .30); put(fx, pop(330 + 60 * i), tr[i], .5)
     [put(fx, bell(72 + shift(tr[i] + .1) + k), tr[i] + .04 + j * .05, .06) for j, k in enumerate((0, 4, 7, 12))]
-put(fx, boing(), tr[0] + .1, .16); t = tt(.5); put(fx, sweep(620 + 260 * np.sin(2 * np.pi * 15 * t) + 300 * t) * np.exp(-t * 4) * np.clip(t / .02, 0, 1), B["r1"]["t0"] - .06, .07)
-put(fx, inflate(), tr[2] + .06, .26); put(fx, slam(), tr[2] + .62, .5); put(fx, shrink(), tr[3] + .08, .13); [put(fx, pop(1100 + 200 * (k % 2)), tr[3] + .8 + k * .25, .10) for k in range(5)]
+# effects that belong to a skin: they play wherever that food sits in the episode
+def fade(d, a=.03, r=.12): t = tt(d); return np.clip(t / a, 0, 1) * np.clip((d - t) / r, 0, 1)
+def roar(d):
+    t = tt(d); w = 1 + .35 * np.interp(t, np.linspace(0, d, int(d * 26) + 2), rng.standard_normal(int(d * 26) + 2))
+    return (filt(noise(d), [90, 700], "band") * 1.5 + filt(noise(d), [700, 3800], "band") * .55 + .25 * np.sin(2 * np.pi * 58 * t)) * w * fade(d, .07, .28)
+def crackle(d, n, lo=1800, hi=6500):
+    o = np.zeros(int(d * SR) + SR // 8)
+    for k in range(n): m = int(.02 * SR); f = lo + (hi - lo) * rng.random(); c = np.sin(2 * np.pi * f * np.arange(m) / SR) * np.exp(-np.arange(m) / (m * .16)); put_local(o, c, rng.random() * d, .3 + .7 * rng.random())
+    return o
+def shatter():
+    d = .9; o = filt(noise(d), 3200, "high") * np.exp(-tt(d) * 13) * .7
+    for k in range(34): e = .28; q = tt(e); put_local(o, np.sin(2 * np.pi * (2200 + 5200 * rng.random()) * q) * np.exp(-q * 22), rng.random() ** 1.6 * .5, .16)
+    return o
+def theremin(d, a, b): t = tt(d); return sweep(a + (b - a) * np.clip(t / (d * .7), 0, 1) ** .8 + 14 * np.sin(2 * np.pi * 6 * t)) * fade(d, .08, .3)
+def wub(d, f0=150): t = tt(d); return sweep(f0 * (1 + .55 * np.sin(2 * np.pi * 3 * t)) + 30 * np.sin(2 * np.pi * 9 * t)) * fade(d, .02, .2)
+for i, f in enumerate(ep["foods"]):
+    k, a = f["skin"], tr[i]; e = B[f"q{i + 1}"]["t0"] if i < 3 else B["all"]["t0"]; r = B[f"r{i}"]["t0"]; z = B.get(f"z{i}", {"t0": r, "t1": e})
+    if k == "strawberry": put(fx, boing(), a + .1, .16)
+    if k == "lemon": t = tt(.5); put(fx, sweep(620 + 260 * np.sin(2 * np.pi * 15 * t) + 300 * t) * np.exp(-t * 4) * np.clip(t / .02, 0, 1), r - .06, .07)
+    if k == "watermelon": put(fx, inflate(), a + .06, .26); put(fx, slam(), a + .62, .5)
+    if k == "blueberry": put(fx, shrink(), a + .08, .13); [put(fx, pop(1100 + 200 * (j % 2)), a + .8 + j * .25, .10) for j in range(5)]
+    if k == "chilli": put(fx, roar(.55), a + .02, .20); put(fx, crackle(e - a, 60, 900, 3000), a, .07); put(fx, whoosh(.34, 300, 1800), z["t0"] - .34, .20); put(fx, roar(z["t1"] - z["t0"] + .3), z["t0"] - .04, .52)
+    if k == "ice": put(fx, crackle(.5, 40), a, .14); [put(fx, bell(96 - 2 * j, .5), a + .1 + j * .07, .05) for j in range(6)]; put(fx, crackle(.32, 60), z["t0"] - .06, .20); put(fx, bell(91, 1.1), z["t0"] + .22, .13); put(fx, slam(), z["t0"] + .2, .34); put(fx, shatter(), e - .10, .46); put(fx, slam(), e - .10, .34)
+    if k == "cloud": put(fx, whoosh(.8, 300, 1500), a, .22); put(fx, theremin(max(.8, e - a), 330, 700), a + .08, .055); [put(fx, bell(84 + (0, 4, 7, 11, 14)[j], .8), a + .25 + j * .16, .05) for j in range(5)]
+    if k == "jelly": put(fx, wub(e - a), a + .04, .20); [put(fx, boing(150 + 40 * (j % 2), .34), a + .15 + j * 1 / 3, .13) for j in range(int((e - a) * 3) - 1)]
+if ep.get("finale", {}).get("skin") == "galaxy":
+    t = tt(2.2); put(fx, sum(np.sin(2 * np.pi * hz(67 + n) * t + 2.2 * np.sin(2 * np.pi * .7 * t + n)) for n in (0, 7, 12, 16)) / 4 * fade(2.2, .3, 1.2), boom + .1, .10); [put(fx, bell(86 + (0, 5, 7, 12, 14, 19)[j % 6], .9), boom + .7 + j * .15, .045) for j in range(12)]
 put(fx, slam(), stop - .03, .42); s = tt(.35); put(fx, brass(41, .32) * .8, stop - .03, .13)
 wh, we = B["whirl"]["t0"], B["whirl"]["t1"]; t = tt(we - wh + .8); u = t / t[-1]; put(fx, (filt(noise(len(t) / SR)[:len(t)], [500, 5000], "band") * .5 + .35 * sweep(180 + 900 * u ** 2)) * u ** 1.3, wh, .26)
 [put(fx, pop(380 + 34 * k), wh + .34 + k * .036, .26) for k in range(22)]; k = 0; t0 = wh

@@ -6,6 +6,11 @@ export const SKINS={ // id = pattern number in the shader; limb = arms, feet, an
  lemon:{id:2,limb:'#f5a800',lid:'#f7c600',brow:'#8a5a00',bg:['#7a3cff','#9a68ff']},
  watermelon:{id:3,limb:'#157a35',lid:'#2a9a48',brow:'#0b3d1a',bg:['#ff4d5e','#ff7a80']},
  blueberry:{id:4,limb:'#2a35a8',lid:'#3b4bd0',brow:'#131a5c',bg:['#ff8a1f','#ffab4d']},
+ chilli:{id:6,limb:'#c21602',lid:'#e03a0a',brow:'#4d0600',bg:['#3f0f66','#57198a']},
+ ice:{id:7,limb:'#3fa9ee',lid:'#7fd0fb',brow:'#0f4f93',bg:['#0a63c9','#1f86ea']},
+ cloud:{id:8,limb:'#c9dbff',lid:'#dbe7ff',brow:'#5d78b5',bg:['#ff8fc0','#ffb3d6']},
+ jelly:{id:9,limb:'#2fbf3a',lid:'#5fdc4f',brow:'#0f6b1c',bg:['#ff7a00','#ff9d33']},
+ galaxy:{id:10,limb:'#6a35e0',lid:'#8a55f5',brow:'#f3d6ff',bg:['#0b0630','#140a48']},
  rainbow:{id:5,limb:'#ff4fa0',lid:'#ff9a3d',brow:'#3a1a6e',bg:['#4a1fc0','#6433e6']},
 };
 export const BR=new THREE.Vector3(1.28,1.17,1.12); // body radii
@@ -24,19 +29,27 @@ const PAT=`
   if(id<2.5){ vec3 c=mix(vec3(1.,.82,.0),vec3(1.,.95,.12),smoothstep(-1.,1.,p.y)); vec2 g=vec2(lo*7.,la*7.); vec2 f=fract(g)-.5; float h=hash(floor(g)); return c*(1.-.10*smoothstep(.16,.05,length(f+(h-.5)*.4))); }
   if(id<3.5){ float s=sin(lo*7.+.55*sin(la*9.)+.28*sin(la*21.+lo*3.)); vec3 c=mix(vec3(.05,.36,.13),vec3(.36,.78,.30),smoothstep(-.18,.22,s)); return c; }
   if(id<4.5){ vec3 c=mix(vec3(.17,.22,.72),vec3(.36,.46,.98),smoothstep(-1.,1.,p.y)); float b=sin(lo*5.+la*3.)*sin(la*7.-lo*2.); return mix(c,vec3(.62,.70,1.),.16*smoothstep(.1,.9,b)); }
+  if(id>5.5){
+   if(id<6.5){ float f=p.y+.20*sin(lo*6.+uTime*5.)*.6+.12*sin(lo*13.-uTime*8.); vec3 c=mix(vec3(1.,.82,.16),vec3(1.,.42,.04),smoothstep(-.95,-.35,f)); c=mix(c,vec3(.93,.10,.03),smoothstep(-.35,.25,f)); return mix(c,vec3(.72,.03,.03),smoothstep(.3,1.,f)); }
+   if(id<7.5){ vec2 g=vec2(lo*2.6,la*3.2); vec2 ip=floor(g),fp=fract(g); float d1=9.,d2=9.; float hh=0.; for(int j=-1;j<=1;j++)for(int i=-1;i<=1;i++){vec2 b=vec2(float(i),float(j)); vec2 r=b+vec2(hash(ip+b),hash(ip+b+7.3))-fp; float d=dot(r,r); if(d<d1){d2=d1;d1=d;hh=hash(ip+b+3.1);}else if(d<d2)d2=d;} float e=sqrt(d2)-sqrt(d1); vec3 c=mix(vec3(.38,.76,.99),vec3(.72,.92,1.),hh); return mix(vec3(.96,1.,1.),c,smoothstep(.02,.09,e)); }
+   if(id<8.5) return mix(vec3(.80,.88,1.),vec3(1.),smoothstep(-1.,.4,p.y));
+   if(id<9.5){ vec3 c=mix(vec3(.62,.98,.28),vec3(.16,.80,.26),pow(1.-clamp(n.z,0.,1.),1.3)); c=mix(c,vec3(.85,1.,.45),.5*smoothstep(-.2,-1.1,p.y)); vec2 g=vec2(lo*4.,la*4.+uTime*.25); vec2 f=fract(g)-.5; float h=hash(floor(g)); float d=length(f-(h-.5)*.5); return mix(c,vec3(.92,1.,.75),.75*step(.45,h)*smoothstep(.10+.10*h,.07+.10*h,d)); }
+   float a1=sin(lo*2.+la*3.+uTime*.7+1.6*sin(la*2.3-uTime*.4)), a2=sin(lo*3.-la*4.-uTime*.5+1.3*sin(lo*2.+uTime*.3)); vec3 c=mix(vec3(.10,.05,.34),vec3(.42,.12,.78),smoothstep(-.6,.9,a1)); c=mix(c,vec3(1.,.25,.66),.75*smoothstep(.35,1.,a2)); c=mix(c,vec3(.15,.65,1.),.6*smoothstep(.55,1.,-a2));
+   vec2 g=vec2(lo*8.,la*9.); vec2 ip=floor(g); float h=hash(ip); vec2 f=fract(g)-.5-(vec2(hash(ip+1.7),h)-.5)*.6; float st=step(.55,h)*smoothstep(.13,.03,length(f)*(1.3-.5*h)); return mix(c,vec3(1.,1.,.92),st);
+  }
   float h=p.y*.36+.08*sin(lo*3.+uTime*4.)-uTime*.55; return hsv(floor(fract(h)*7.)/7.,.78,1.);
  }
- vec3 muz(float id){ if(id<.5)return vec3(.66,.97,.91); if(id<1.5)return vec3(1.,.74,.76); if(id<2.5)return vec3(1.,.97,.70); if(id<3.5)return vec3(1.,.40,.44); if(id<4.5)return vec3(.78,.83,1.); return vec3(1.,1.,1.); }
+ vec3 muz(float id){ if(id<.5)return vec3(.66,.97,.91); if(id<1.5)return vec3(1.,.74,.76); if(id<2.5)return vec3(1.,.97,.70); if(id<3.5)return vec3(1.,.40,.44); if(id<4.5)return vec3(.78,.83,1.); if(id<5.5)return vec3(1.); if(id<6.5)return vec3(1.,.86,.45); if(id<7.5)return vec3(.93,.99,1.); if(id<8.5)return vec3(1.,.93,.97); if(id<9.5)return vec3(.93,1.,.72); return vec3(.80,.66,1.); }
  float mouthD(vec3 p){ float x=p.x/uMouth.y; float y=p.y-uMouth.x-uCurve*x*x; float h=y>0.?uMouth.z:uMouth.w; return length(vec2(x,y/max(h,.001)))-1.; }
 `;
-const Vert=`uniform float uLump,uLumpY; varying vec3 vP;`;
+const Vert=`uniform float uLump,uLumpY,uJ,uTime; varying vec3 vP;`;
 export function makeWibbo(){
   const G=new THREE.Group(), body=new THREE.Group(); G.add(body);
-  const U={uA:{value:0},uB:{value:0},uWipe:{value:9},uTime:{value:0},uGlow:{value:0},uMouth:{value:new THREE.Vector4(-.38,.3,.02,.1)},uCurve:{value:.12},uCheek:{value:1},uLump:{value:0},uLumpY:{value:0}};
+  const U={uA:{value:0},uB:{value:0},uWipe:{value:9},uTime:{value:0},uGlow:{value:0},uMouth:{value:new THREE.Vector4(-.38,.3,.02,.1)},uCurve:{value:.12},uCheek:{value:1},uLump:{value:0},uLumpY:{value:0},uJ:{value:0}};
   const mat=new THREE.MeshPhysicalMaterial({roughness:.34,clearcoat:.55,clearcoatRoughness:.22,envMapIntensity:.6});
   mat.onBeforeCompile=s=>{ Object.assign(s.uniforms,U);
     s.vertexShader=s.vertexShader.replace('#include <common>','#include <common>\n'+Vert)
-     .replace('#include <begin_vertex>',`vec3 transformed=position; vP=position; transformed+=normal*uLump*exp(-pow((position.y-uLumpY)/.34,2.));`);
+     .replace('#include <begin_vertex>',`vec3 transformed=position; vP=position; transformed+=normal*uLump*exp(-pow((position.y-uLumpY)/.34,2.)); transformed+=normal*uJ*(sin(position.y*5.-uTime*19.)*.6+sin(position.x*6.+uTime*15.)*.4)*(1.-.75*smoothstep(.2,.9,position.z));`);
     s.fragmentShader=s.fragmentShader.replace('#include <common>','#include <common>\n'+PAT)
      .replace('#include <color_fragment>',`
       float md=vP.z>.0?mouthD(vP):9.; if(md<0.) discard;
@@ -87,7 +100,7 @@ export function makeWibbo(){
   hats.watermelon=crown(3,.10,.20,leafM); hats.blueberry=crown(6,.17,.22,new THREE.MeshPhysicalMaterial({color:'#1c2580',roughness:.5,side:THREE.DoubleSide}));
   const c1=new THREE.Color(),c2=new THREE.Color();
   function pose(p){ // p: every value is plain numbers, so any frame can be drawn on its own
-    U.uTime.value=p.t; U.uA.value=SKINS[p.a].id; U.uB.value=SKINS[p.b].id; U.uWipe.value=p.wipe; U.uGlow.value=p.glow||0; U.uLump.value=p.lump||0; U.uLumpY.value=p.lumpY||0;
+    U.uTime.value=p.t; U.uA.value=SKINS[p.a].id; U.uB.value=SKINS[p.b].id; U.uWipe.value=p.wipe; U.uGlow.value=p.glow||0; U.uLump.value=p.lump||0; U.uLumpY.value=p.lumpY||0; U.uJ.value=p.j||0; shell.scale.setScalar(p.j?.86:.985);
     const k=THREE.MathUtils.smoothstep(p.wipe,-.6,.8); const mix=(m,f)=>{c1.set(SKINS[p.a][f]);c2.set(SKINS[p.b][f]); m.color.copy(c1.lerp(c2,k)); };
     mix(limbM,'limb');mix(lidM,'lid');mix(browM,'brow'); if(p.b==='rainbow'&&k>.5){limbM.color.setHSL((p.t*.6)%1,.9,.55);lidM.color.setHSL((p.t*.6+.3)%1,.9,.55);}
     // mouth: open 0..1, wide, smile curve
