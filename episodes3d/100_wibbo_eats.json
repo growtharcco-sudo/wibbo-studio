@@ -1,0 +1,36 @@
+{
+ "id": "100_wibbo_eats",
+ "series": "Wibbo Eats",
+ "foods": [
+  {"food": "strawberry", "skin": "strawberry", "word": "RED!"},
+  {"food": "lemon", "skin": "lemon", "word": "YELLOW!"},
+  {"food": "watermelon", "skin": "watermelon", "word": "GREEN!"},
+  {"food": "blueberry", "skin": "blueberry", "word": "BLUE!"}
+ ],
+ "beats": [
+  {"id": "q0", "by": "narrator", "say": "What if Wibbo eats a strawberry?", "cap": "What if Wibbo eats|a STRAWBERRY?", "pause": 0.1},
+  {"id": "g0", "hold": 0.62, "pause": 0.02},
+  {"id": "c0", "by": "narrator", "say": "Red Wibbo!", "pause": 0},
+  {"id": "r0", "by": "wibbo", "say": "Yummy!", "pause": 0.12},
+  {"id": "q1", "by": "narrator", "say": "A sour lemon?", "cap": "A sour LEMON?", "pause": 0.28},
+  {"id": "g1", "hold": 0.62, "pause": 0.02},
+  {"id": "c1", "by": "narrator", "say": "Yellow Wibbo!", "pause": 0},
+  {"id": "r1", "by": "wibbo", "say": "Ooh! So sour!", "pause": 0.1},
+  {"id": "q2", "by": "narrator", "say": "A whole watermelon?", "cap": "A whole|WATERMELON?", "pause": 0.28},
+  {"id": "g2", "hold": 0.8, "pause": 0.02},
+  {"id": "c2", "by": "narrator", "say": "Green Wibbo!", "pause": 0},
+  {"id": "r2", "by": "wibbo", "say": "I'm huge!", "pitch": 0.98, "pause": 0.12},
+  {"id": "q3", "by": "narrator", "say": "One tiny blueberry?", "cap": "One tiny|BLUEBERRY?", "pause": 0.3},
+  {"id": "g3", "hold": 0.62, "pause": 0.02},
+  {"id": "c3", "by": "narrator", "say": "Blue Wibbo!", "pause": 0},
+  {"id": "r3", "by": "wibbo", "say": "I'm so tiny!", "pitch": 1.75, "pause": 0.12},
+  {"id": "all", "by": "wibbo", "say": "I'll eat them all!", "cap": "I'll eat|them ALL!", "pause": 0.4},
+  {"id": "no", "by": "narrator", "say": "No, Wibbo!", "pause": 0.08},
+  {"id": "whirl", "hold": 1.25, "pause": 0.05},
+  {"id": "rumble", "hold": 0.85, "pause": 0},
+  {"id": "boom", "hold": 0.45, "pause": 0},
+  {"id": "rain", "by": "narrator", "say": "Rainbow Wibbo!", "pause": 0},
+  {"id": "ask", "by": "narrator", "say": "Which one is your favourite?", "cap": "Which one is|YOUR favourite?", "pause": 0.45}
+ ],
+ "end_at": 23.0
+}

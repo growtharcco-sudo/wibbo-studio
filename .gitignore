@@ -11,3 +11,5 @@ queue/*/parts/
 .changed
 __pycache__/
 *.pyc
+
+work/
