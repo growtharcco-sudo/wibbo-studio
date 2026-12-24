@@ -1,0 +1,18 @@
+{
+ "id": "200_shadow_theatre", "series": "Shadow Theatre", "page": "shadow.html",
+ "rounds": [{"t": 1.8, "k": "icecream", "word": "ICE CREAM!"}, {"t": 6.0, "k": "giraffe", "word": "GIRAFFE!"}, {"t": 10.2, "k": "rocket", "word": "ROCKET!"}],
+ "monster": 14.4, "lights": 18.3, "bye": 24.0,
+ "beats": [
+  {"id": "hook", "by": "narrator", "say": "Can you guess the shadow?", "cap": "Can you guess|the SHADOW?", "at": 0.1},
+  {"id": "q0", "by": "narrator", "say": "What is it?", "at": 1.85}, {"id": "r0", "by": "narrator", "say": "An ice cream!", "at": 4.3},
+  {"id": "q1", "by": "narrator", "say": "And this one?", "at": 6.1}, {"id": "r1", "by": "narrator", "say": "A giraffe!", "at": 8.5},
+  {"id": "q2", "by": "narrator", "say": "What about this?", "at": 10.3}, {"id": "r2", "by": "narrator", "say": "A rocket!", "at": 12.7},
+  {"id": "who", "by": "narrator", "say": "And who is this?", "cap": "And who|is THIS?", "at": 14.55},
+  {"id": "raar", "by": "wibbo", "say": "Raar! Raar!", "cap": "RAAAR!", "pitch": 0.86, "at": 16.2},
+  {"id": "mon", "by": "narrator", "say": "A monster?", "cap": "A MONSTER?!", "at": 17.15},
+  {"id": "no", "by": "narrator", "say": "No, Wibbo!", "at": 18.75},
+  {"id": "me", "by": "wibbo", "say": "Surprise! It's me!", "cap": "It's ME!", "at": 20.0},
+  {"id": "ask", "by": "narrator", "say": "Did he scare you?", "cap": "Did he|SCARE you?", "at": 22.0}
+ ],
+ "end_at": 26.0
+}
