@@ -1,0 +1,132 @@
+{
+ "id": "180_colour_lab",
+ "series": "Colour Lab",
+ "page": "lab.html",
+ "paint": {
+  "RED": "#ff1f3a",
+  "YELLOW": "#ffd900",
+  "BLUE": "#1f5bff",
+  "ORANGE": "#ff8000",
+  "GREEN": "#1fbf3a",
+  "PURPLE": "#8f2be0"
+ },
+ "rounds": [
+  {
+   "t": 1.95,
+   "a": "RED",
+   "b": "YELLOW",
+   "r": "ORANGE"
+  },
+  {
+   "t": 6.95,
+   "a": "BLUE",
+   "b": "YELLOW",
+   "r": "GREEN"
+  },
+  {
+   "t": 11.95,
+   "a": "RED",
+   "b": "BLUE",
+   "r": "PURPLE"
+  }
+ ],
+ "all": 17.0,
+ "erupt": 19.9,
+ "clean": 23.9,
+ "beats": [
+  {
+   "id": "hook",
+   "by": "narrator",
+   "say": "What colour will it make?",
+   "cap": "What colour|will it MAKE?",
+   "at": 0.1
+  },
+  {
+   "id": "a0",
+   "by": "narrator",
+   "say": "Red,",
+   "at": 1.95
+  },
+  {
+   "id": "b0",
+   "by": "narrator",
+   "say": "and yellow!",
+   "at": 2.8
+  },
+  {
+   "id": "r0",
+   "by": "narrator",
+   "say": "Orange!",
+   "at": 5.22
+  },
+  {
+   "id": "a1",
+   "by": "narrator",
+   "say": "Blue,",
+   "at": 6.95
+  },
+  {
+   "id": "b1",
+   "by": "narrator",
+   "say": "and yellow!",
+   "at": 7.8
+  },
+  {
+   "id": "r1",
+   "by": "narrator",
+   "say": "Green!",
+   "at": 10.22
+  },
+  {
+   "id": "a2",
+   "by": "narrator",
+   "say": "Red,",
+   "at": 11.95
+  },
+  {
+   "id": "b2",
+   "by": "narrator",
+   "say": "and blue!",
+   "at": 12.8
+  },
+  {
+   "id": "r2",
+   "by": "narrator",
+   "say": "Purple!",
+   "at": 15.22
+  },
+  {
+   "id": "all",
+   "by": "wibbo",
+   "say": "All the colours!",
+   "cap": "ALL the|COLOURS!",
+   "at": 16.9
+  },
+  {
+   "id": "no",
+   "by": "narrator",
+   "say": "No, Wibbo!",
+   "at": 18.75
+  },
+  {
+   "id": "br",
+   "by": "narrator",
+   "say": "Rainbow!",
+   "at": 21.0
+  },
+  {
+   "id": "oops",
+   "by": "wibbo",
+   "say": "Oopsie!",
+   "at": 21.95
+  },
+  {
+   "id": "ask",
+   "by": "narrator",
+   "say": "Did you guess them all?",
+   "cap": "Did YOU guess|them ALL?",
+   "at": 22.8
+  }
+ ],
+ "end_at": 26.0
+}
