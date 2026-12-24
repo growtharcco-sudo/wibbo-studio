@@ -1,0 +1,24 @@
+{
+ "id": "170_wibbo_band", "series": "Wibbo Band", "page": "band.html",
+ "band": [
+  {"skin": "strawberry", "word": "BOOM", "col": "#ff3b55", "bar": 1, "steps": [0, 6, 8, 10]},
+  {"skin": "lemon", "word": "CLAP", "col": "#ffd91a", "bar": 2, "steps": [4, 12, 14]},
+  {"skin": "blueberry", "word": "DUM", "col": "#4f7bff", "bar": 3, "steps": [0, 3, 6, 8, 11, 14]},
+  {"skin": "jelly", "word": "DING", "col": "#35d13f", "bar": 4, "steps": [2, 6, 8, 10, 14]},
+  {"skin": "rainbow", "word": "LA", "col": "#ff6ad0", "bar": 5, "steps": [0, 4, 6, 8, 12]},
+  {"skin": "duck", "word": "QUACK", "col": "#ff9a1f", "bar": 6, "steps": [6, 7, 14]}
+ ],
+ "all": 14.0, "hush": 18.0, "press": 20.0, "crash": 24.0,
+ "beats": [
+  {"id": "hook", "by": "narrator", "say": "Let's make a song!", "cap": "Let's make|a SONG!", "at": 0.1},
+  {"id": "b0", "by": "narrator", "say": "Drum!", "cap": "DRUM!", "at": 1.6}, {"id": "b1", "by": "narrator", "say": "Clap!", "cap": "CLAP!", "at": 3.6},
+  {"id": "b2", "by": "narrator", "say": "Bass!", "cap": "BASS!", "at": 5.6}, {"id": "b3", "by": "narrator", "say": "Bells!", "cap": "BELLS!", "at": 7.6},
+  {"id": "b4", "by": "narrator", "say": "Sing!", "cap": "SING!", "at": 9.6}, {"id": "b5", "by": "duck", "say": "Quack!", "cap": "DUCK?!", "at": 12.0},
+  {"id": "allb", "by": "narrator", "say": "All together!", "cap": "ALL TOGETHER!", "at": 13.35},
+  {"id": "dont", "by": "narrator", "say": "Don't press that!", "cap": "DON'T|press that!", "at": 18.15},
+  {"id": "ooh", "by": "wibbo", "say": "Hee hee!", "at": 19.3},
+  {"id": "no", "by": "narrator", "say": "No, Wibbo!", "at": 20.25},
+  {"id": "oops", "by": "wibbo", "say": "Oops!", "cap": "OOPS!", "at": 24.5}
+ ],
+ "end_at": 26.0
+}
