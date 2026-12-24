@@ -1,0 +1,17 @@
+{
+ "id": "150_doughnut_run", "series": "Wibbo Run", "page": "run.html",
+ "moves": [["jump", 3.5], ["jump", 5.0], ["duck", 7.5], ["jump", 9.0], ["duck", 10.5], ["left", 13.5], ["right", 15.0], ["left", 16.5]],
+ "stop": 17.9, "go": 23.5,
+ "beats": [
+  {"id": "hook", "by": "narrator", "say": "Run with Wibbo! Run!", "cap": "RUN with|WIBBO!", "at": 0.1},
+  {"id": "c0", "by": "narrator", "say": "Jump!", "at": 2.72}, {"id": "c1", "by": "narrator", "say": "Jump!", "at": 4.22},
+  {"id": "c2", "by": "narrator", "say": "Duck!", "at": 6.72}, {"id": "c3", "by": "narrator", "say": "Jump!", "at": 8.22}, {"id": "c4", "by": "narrator", "say": "Duck!", "at": 9.72},
+  {"id": "c5", "by": "narrator", "say": "Left!", "at": 12.65}, {"id": "c6", "by": "narrator", "say": "Right!", "at": 14.15}, {"id": "c7", "by": "narrator", "say": "Left!", "at": 15.65},
+  {"id": "tired", "by": "wibbo", "say": "Phew! So tired!", "cap": "So|TIRED!", "at": 18.0},
+  {"id": "yum", "by": "wibbo", "say": "Ooh! Yummy!", "cap": "Ooh! YUMMY!", "at": 19.75},
+  {"id": "no", "by": "narrator", "say": "No, Wibbo!", "at": 21.95},
+  {"id": "uh", "by": "wibbo", "say": "Uh oh!", "cap": "UH OH!", "at": 22.95},
+  {"id": "ask", "by": "narrator", "say": "Did you keep up?", "cap": "Did YOU|keep UP?", "at": 24.0}
+ ],
+ "end_at": 26.0
+}

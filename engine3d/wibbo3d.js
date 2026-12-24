@@ -121,5 +121,5 @@ export function makeWibbo(){
     G.scale.setScalar(p.S||1); G.position.set(p.x||0,p.y||0,0);
     const lift=Math.max(0,p.kick||0); fL.position.y=fR.position.y=-1.10; fL.rotation.x=lift; fR.rotation.x=lift*.6; fL.position.x=-.52*p.sx; fR.position.x=.52*p.sx;
   }
-  return {group:G,body,pose};
+  return {group:G,body,pose,fL,fR,armL,armR};
 }
