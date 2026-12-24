@@ -1,0 +1,18 @@
+{
+ "id": "190_new_year", "series": "Countdown", "page": "count.html", "year": "2027",
+ "nums": [[10, 2], [9, 3], [8, 4], [7, 5], [6, 6], [5, 7], [4, 8], [3, 9], [2, 12], [1, 13]],
+ "go": 14.0, "write": 16.1, "written": 19.9, "home": 24.1,
+ "beats": [
+  {"id": "hook", "by": "narrator", "say": "Count down with Wibbo!", "cap": "COUNT DOWN|with Wibbo!", "at": 0.1},
+  {"id": "n10", "by": "narrator", "say": "Ten!", "at": 2.0}, {"id": "n9", "by": "narrator", "say": "Nine!", "at": 3.0}, {"id": "n8", "by": "narrator", "say": "Eight!", "at": 4.0},
+  {"id": "n7", "by": "narrator", "say": "Seven!", "at": 5.0}, {"id": "n6", "by": "narrator", "say": "Number six!", "at": 5.98}, {"id": "n5", "by": "narrator", "say": "Five!", "at": 7.0},
+  {"id": "n4", "by": "narrator", "say": "Four!", "at": 8.0}, {"id": "n3", "by": "narrator", "say": "Three!", "at": 9.0},
+  {"id": "no", "by": "narrator", "say": "No, Wibbo!", "at": 10.1}, {"id": "wake", "by": "narrator", "say": "Wake up!", "cap": "WAKE UP!", "at": 11.0},
+  {"id": "n2", "by": "narrator", "say": "Two!", "at": 12.0}, {"id": "n1", "by": "narrator", "say": "One!", "at": 13.0},
+  {"id": "go", "by": "narrator", "say": "Blast off!", "cap": "BLAST OFF!", "at": 13.6},
+  {"id": "whee", "by": "wibbo", "say": "Wheee!", "at": 15.2},
+  {"id": "happy", "by": "narrator", "say": "Happy New Year!", "cap": "HAPPY|NEW YEAR!", "at": 20.0},
+  {"id": "yay", "by": "wibbo", "say": "Happy New Year!", "at": 21.7}
+ ],
+ "end_at": 26.0
+}
