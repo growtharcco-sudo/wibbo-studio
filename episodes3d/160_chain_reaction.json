@@ -1,0 +1,17 @@
+{
+ "id": "160_chain_reaction", "series": "Wibbo Machine", "page": "chain.html",
+ "push": 2.6, "helix": 7.0, "drop": 10.6, "land": 13.0, "throw": 14.5, "splat": 17.2, "shake": 20.6,
+ "beats": [
+  {"id": "hook", "by": "narrator", "say": "What if Wibbo pushes this?", "cap": "What if Wibbo|PUSHES this?", "at": 0.1},
+  {"id": "push", "by": "wibbo", "say": "Push!", "at": 2.25},
+  {"id": "go", "by": "narrator", "say": "Go! Go! Go!", "cap": "GO! GO! GO!", "at": 4.2},
+  {"id": "ball", "by": "narrator", "say": "Round and round!", "cap": "ROUND and|ROUND!", "at": 7.7},
+  {"id": "duck", "by": "duck", "say": "Quack!", "cap": "QUAAACK!", "at": 11.0},
+  {"id": "but", "by": "narrator", "say": "Uh oh! The button!", "cap": "Uh oh!|The BUTTON!", "at": 13.1},
+  {"id": "pie", "by": "narrator", "say": "Look out, Wibbo!", "cap": "LOOK OUT,|Wibbo!", "at": 15.2},
+  {"id": "yum", "by": "wibbo", "say": "Mmm! Yummy!", "cap": "Mmm! YUMMY!", "at": 18.35},
+  {"id": "no", "by": "narrator", "say": "No, Wibbo!", "at": 19.4},
+  {"id": "again", "by": "wibbo", "say": "Again! Again!", "cap": "AGAIN! AGAIN!", "at": 21.2}
+ ],
+ "end_at": 24.0
+}
