@@ -1,0 +1,154 @@
+{
+ "id": "120_wibbo_race",
+ "series": "Wibbo Race",
+ "page": "race.html",
+ "track": "120_race.json",
+ "racers": [
+  "strawberry",
+  "lemon",
+  "blueberry",
+  "jelly"
+ ],
+ "names": [
+  "RED",
+  "YELLOW",
+  "BLUE",
+  "GREEN"
+ ],
+ "beats": [
+  {
+   "id": "hook",
+   "by": "narrator",
+   "say": "Who will win? Pick a colour!",
+   "cap": "Who will WIN?|Pick a COLOUR!",
+   "pause": 0.1
+  },
+  {
+   "id": "red",
+   "by": "narrator",
+   "say": "Red!",
+   "pause": 0.1
+  },
+  {
+   "id": "yellow",
+   "by": "narrator",
+   "say": "Yellow!",
+   "pause": 0.04
+  },
+  {
+   "id": "blue",
+   "by": "narrator",
+   "say": "Blue!",
+   "pause": 0.04
+  },
+  {
+   "id": "green",
+   "by": "narrator",
+   "say": "Green!",
+   "pause": 0.04
+  },
+  {
+   "id": "cd",
+   "by": "narrator",
+   "say": "Three, two, one,",
+   "pause": 0.12
+  },
+  {
+   "id": "go",
+   "by": "narrator",
+   "say": "Go!",
+   "pause": 0.08
+  },
+  {
+   "id": "c1",
+   "by": "narrator",
+   "say": "Yellow is winning!",
+   "cap": "YELLOW|is winning!",
+   "after": [
+    "go",
+    4.3
+   ]
+  },
+  {
+   "id": "c2",
+   "by": "narrator",
+   "say": "Hurry up, Green!",
+   "cap": "Hurry up,|GREEN!",
+   "after": [
+    "go",
+    6.9
+   ]
+  },
+  {
+   "id": "c3",
+   "by": "narrator",
+   "say": "Blue takes the lead!",
+   "cap": "BLUE|takes the lead!",
+   "after": [
+    "go",
+    10.95
+   ]
+  },
+  {
+   "id": "c4",
+   "by": "narrator",
+   "say": "Yellow is back!",
+   "cap": "YELLOW|is back!",
+   "after": [
+    "go",
+    12.5
+   ]
+  },
+  {
+   "id": "c5",
+   "by": "narrator",
+   "say": "Blue again!",
+   "cap": "BLUE again!",
+   "after": [
+    "go",
+    14.15
+   ]
+  },
+  {
+   "id": "c6",
+   "by": "narrator",
+   "say": "Here they come!",
+   "cap": "Here they|COME!",
+   "after": [
+    "go",
+    15.2
+   ]
+  },
+  {
+   "id": "whee",
+   "by": "wibbo",
+   "say": "I win! I win!",
+   "cap": "I WIN!",
+   "after": [
+    "go",
+    17.0
+   ]
+  },
+  {
+   "id": "no",
+   "by": "narrator",
+   "say": "No, Wibbo!",
+   "pause": 0.12
+  },
+  {
+   "id": "win",
+   "by": "narrator",
+   "say": "Blue is the winner!",
+   "cap": "BLUE|WINS!",
+   "pause": 0.55
+  },
+  {
+   "id": "ask",
+   "by": "narrator",
+   "say": "Did your colour win?",
+   "cap": "Did YOUR|colour WIN?",
+   "pause": 0.45
+  }
+ ],
+ "end_at": 28.0
+}
