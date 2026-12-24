@@ -1,0 +1,32 @@
+{
+ "id": "140_how_big", "series": "How Big", "page": "grow.html",
+ "things": [
+  {"k": "strawberry", "m": 0.035, "tag": "STRAWBERRY", "size": ""},
+  {"k": "duck", "m": 0.6, "tag": "DUCK", "size": ""},
+  {"k": "giraffe", "m": 5.5, "tag": "GIRAFFE", "size": "5.5 metres"},
+  {"k": "tower", "m": 330, "tag": "EIFFEL TOWER", "size": "330 metres"},
+  {"k": "everest", "m": 8849, "tag": "MOUNT EVEREST", "size": "8,849 metres"},
+  {"k": "moon", "m": 3475000, "tag": "THE MOON", "size": "3,475 km wide"}
+ ],
+ "beats": [
+  {"id": "hook", "by": "narrator", "say": "How big can Wibbo grow?", "cap": "How BIG can|Wibbo GROW?", "pause": 0.1},
+  {"id": "b0", "by": "wibbo", "say": "Bigger!", "pitch": 1.72, "pause": 0.12}, {"id": "g0", "hold": 0.6, "pause": 0},
+  {"id": "z1", "hold": 0.6, "pause": 0.1}, {"id": "n1", "by": "narrator", "say": "A duck!", "pause": 0},
+  {"id": "b1", "by": "wibbo", "say": "Bigger!", "pitch": 1.6, "pause": 0.05}, {"id": "g1", "hold": 0.6, "pause": 0},
+  {"id": "z2", "hold": 0.6, "pause": 0.1}, {"id": "n2", "by": "narrator", "say": "A giraffe!", "pause": 0},
+  {"id": "b2", "by": "wibbo", "say": "Bigger!", "pitch": 1.45, "pause": 0.05}, {"id": "g2", "hold": 0.6, "pause": 0},
+  {"id": "z3", "hold": 0.75, "pause": 0.1}, {"id": "n3", "by": "narrator", "say": "The Eiffel Tower!", "pause": 0},
+  {"id": "b3", "by": "wibbo", "say": "Bigger!", "pitch": 1.3, "pause": 0.05}, {"id": "g3", "hold": 0.65, "pause": 0},
+  {"id": "z4", "hold": 0.75, "pause": 0.1}, {"id": "n4", "by": "narrator", "say": "Mount Everest!", "pause": 0},
+  {"id": "b4", "by": "wibbo", "say": "Bigger!", "pitch": 1.12, "pause": 0.05}, {"id": "g4", "hold": 0.65, "pause": 0},
+  {"id": "z5", "hold": 1.1, "pause": 0.1}, {"id": "n5", "by": "narrator", "say": "The Moon!", "pause": 0},
+  {"id": "b5", "by": "wibbo", "say": "Bigger!", "pitch": 0.98, "pause": 0.05}, {"id": "g5", "hold": 0.75, "pause": 0},
+  {"id": "yum", "by": "wibbo", "say": "Mmm, a cookie!", "cap": "Mmm, a|COOKIE!", "pitch": 1.0, "pause": 0.15},
+  {"id": "bite", "hold": 0.5, "pause": 0.05},
+  {"id": "no", "by": "narrator", "say": "No, Wibbo!", "pause": 0.1},
+  {"id": "hic", "hold": 0.55, "pause": 0.1},
+  {"id": "fly", "hold": 2.3, "pause": 0},
+  {"id": "ask", "by": "narrator", "say": "Tiny again!", "cap": "TINY again!", "pause": 0.15}
+ ],
+ "end_at": 24.5
+}
