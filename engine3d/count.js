@@ -17,7 +17,7 @@ function build(font){
     void main(){float y=u.y*.5+.5; vec3 lo=mix(vec3(.98,.35,.62),vec3(.16,.05,.42),h), md=mix(vec3(.42,.16,.78),vec3(.09,.04,.32),h), hi=mix(vec3(.09,.05,.36),vec3(.03,.02,.16),h); vec3 k=mix(mix(lo,md,smoothstep(.10,.50,y)),hi,smoothstep(.42,.95,y)); vec2 p=u*vec2(.5625,1.)+vec2(0.,h*3.);
      k+=h*(1.-.92*sp)*(vec3(.20,.03,.26)*smoothstep(-.1,1.,sin(p.x*3.+1.7*sin(p.y*2.4)))+vec3(0.,.10,.26)*smoothstep(.1,1.,sin(p.y*3.6-1.4*sin(p.x*3.1))));
      for(int i=0;i<3;i++){float s=9.+float(i)*8.;vec2 q=p*s+float(i)*7.;vec2 ip=floor(q);float n=H(ip);vec2 f=fract(q)-.5-(vec2(H(ip+3.1),H(ip+9.7))-.5)*.7;float l=length(f),cr=max(0.,1.-abs(f.x)*34.)*max(0.,1.-abs(f.y)*4.)+max(0.,1.-abs(f.y)*34.)*max(0.,1.-abs(f.x)*4.);k+=max(h,smoothstep(.45,.9,y))*step(.62,n)*(smoothstep(.10,0.,l)+.6*cr*step(.86,n))*(.7+.3*sin(t*2.5+n*40.));}
-     float sl=smoothstep(.985,1.,sin(u.x*70.+sin(floor(u.x*22.))*9.)); k=mix(k,vec3(1.),sl*sp*.5*smoothstep(.2,.8,fract(u.y*.7+t*3.+H(vec2(floor(u.x*22.),1.))))); gl_FragColor=vec4(k,1.);
+     float sl=smoothstep(.985,1.,sin(u.x*70.+sin(floor(u.x*22.))*9.)); k=mix(k,vec3(1.),sl*sp*.20*smoothstep(.2,.8,fract(u.y*.7+t*1.4+H(vec2(floor(u.x*22.),1.))))); gl_FragColor=vec4(k,1.);
      #include <colorspace_fragment>
     }`})); bg.renderOrder=-10; bg.frustumCulled=false; scene.add(bg);
   // toy town behind the pad
