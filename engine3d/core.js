@@ -35,7 +35,7 @@ export function makeWord(scene,font,str,front,side,width=3.55,cap=1.25){
   L.forEach(m=>m.userData.x-=x/2); g.userData={L,f:min(cap,width/x)}; g.visible=false; scene.add(g); return g;
 }
 export function showWord(g,t,t0,t1){ g.visible=t>=t0&&t<t1+.3; if(!g.visible)return; g.scale.setScalar(g.userData.f); g.userData.L.forEach((m,j)=>{const e=spring(seg(t,t0+j*.04,t0+j*.04+1),17,6.5), x=ei(seg(t,t1+j*.015,t1+.2+j*.015)); m.position.set(m.userData.x,lerp(-1.6,0,e)+.06*sin(t*PI*4-j*.8)+x*4,0); m.rotation.set(lerp(-1.6,0,e),.18*sin(t*3+j),.06*sin(t*PI*2+j)); m.scale.setScalar(max(.001,min(1.2,e)));}); }
-const ctx=document.createElement('canvas').getContext('2d'), big=w=>/^[A-Z0-9?!']{2,}$/.test(w)||/^\d/.test(w);
+const ctx=document.createElement('canvas').getContext('2d'), big=w=>/^[A-Z0-9?!']{2,}$/.test(w)||/^\d/.test(w)||w==='STOPS...';
 export function cap(s,t,t0,t1,y=290,fs=122,gap=.07){ // pops in word by word; UPPERCASE words are yellow
   if(t<t0||t>=t1)return ''; const lines=s.split('|'), sz=(w,f)=>{const q=big(w)?f*1.12:f*.86; ctx.font=`${q}px Titan`; return [q,ctx.measureText(w).width];}; let n=0,g='';
   for(const l of lines){let w=0; for(const q of l.split(' ')){const [f,m]=sz(q,fs); w+=m+f*.26;} fs=min(fs,fs*960/w);}

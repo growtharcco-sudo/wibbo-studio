@@ -3,6 +3,7 @@ import * as THREE from 'three';
 import {sin,cos,PI,abs,exp,max,min,floor,cl,seg,ease,eo,ei,lerp,spring,ring,rnd,stage,loadFont,makeWord,showWord,cap,stamp} from './core.js';
 import {makeWibbo} from './wibbo3d.js';
 import {FOODS} from './foods.js';
+import {makeDuck} from './duck.js';
 const G0=-1.45, FPS=30, V=(x,z)=>({x,z});
 const S3=[V(-1.45,.30),V(0,.95),V(1.45,.30)], S5=[V(-1.50,.85),V(0,1.55),V(1.50,.85),V(-.86,-.85),V(.86,-.85)];
 const BG=[['#5b1fe0','#7a3df5'],['#ff6a00','#ff8f1f'],['#120a45','#1f1268'],['#ff3f8e','#ff6cab']];
@@ -24,15 +25,6 @@ function makeCup(){
   const k=new THREE.Mesh(new THREE.SphereGeometry(.15,32,24),gold); k.position.y=1.84; k.castShadow=true; tilt.add(k);
   scene.add(g); return {g,tilt,m};
 }
-function makeDuck(){
-  const g=new THREE.Group(), y=new THREE.MeshPhysicalMaterial({color:'#ffd21a',roughness:.35,clearcoat:.6}), or=new THREE.MeshPhysicalMaterial({color:'#ff7a10',roughness:.35,clearcoat:.6}), k=new THREE.MeshPhysicalMaterial({color:'#120c1c',roughness:.08,clearcoat:1}), wh=new THREE.MeshBasicMaterial({color:'#fff',toneMapped:false}), S=new THREE.SphereGeometry(1,40,30);
-  const add=(p,m,x,Y,z,a,b,c)=>{const q=new THREE.Mesh(S,m); q.position.set(x,Y,z); q.scale.set(a,b,c); q.castShadow=true; p.add(q); return q;};
-  add(g,y,0,.44,-.04,.52,.42,.55); const tail=add(g,y,0,.66,-.56,.18,.2,.24); tail.rotation.x=-.6; const h=new THREE.Group(); h.position.set(0,.98,.10); g.add(h); add(h,y,0,0,0,.40,.38,.38);
-  const wing=s=>{const w=new THREE.Group(); w.position.set(s*.47,.56,0); add(w,y,s*.06,-.12,0,.12,.27,.32); g.add(w); return w;}; const wl=wing(-1),wr=wing(1);
-  for(const s of [-1,1]){add(h,k,s*.17,.08,.325,.085,.11,.05); add(h,wh,s*.17-.025,.125,.375,.03,.035,.014); add(g,or,s*.24,.03,.22,.19,.05,.25); const c=add(h,new THREE.MeshPhysicalMaterial({color:'#ff9a4a',roughness:.6}),s*.29,-.07,.25,.07,.05,.04);}
-  const up=new THREE.Group(),dn=new THREE.Group(); up.position.set(0,-.05,.30); dn.position.copy(up.position); h.add(up,dn); add(up,or,0,.02,.14,.20,.055,.19); add(dn,or,0,-.03,.11,.16,.04,.15);
-  const tuft=add(h,y,.02,.40,-.02,.06,.14,.06); tuft.rotation.z=-.3; g.visible=false; scene.add(g); return {g,h,up,dn,wl,wr};
-}
 function build(font){
   ({R,scene,cam,bg}=stage());
   gold=new THREE.MeshPhysicalMaterial({color:'#ffc21f',roughness:.24,metalness:.25,clearcoat:1,envMapIntensity:1.1});
@@ -44,7 +36,7 @@ function build(font){
   const r1=new THREE.Mesh(new THREE.TorusGeometry(2.97,.13,20,120),gold); r1.rotation.x=PI/2; r1.position.y=-.03; table.add(r1);
   const side=new THREE.Mesh(new THREE.CylinderGeometry(2.92,2.55,1.0,96,1,true),new THREE.MeshPhysicalMaterial({roughness:.35,clearcoat:.7})); side.position.y=-.6; table.add(side); table.userData.side=side; table.position.set(0,G0,.35); scene.add(table);
   bulbs=new THREE.InstancedMesh(new THREE.SphereGeometry(.095,20,16),new THREE.MeshBasicMaterial({toneMapped:false}),44); bulbs.frustumCulled=false; for(let i=0;i<44;i++){const a=i/44*PI*2; o.position.set(sin(a)*2.86,G0-.36,.35+cos(a)*2.86); o.updateMatrix(); bulbs.setMatrixAt(i,o.matrix); bulbs.setColorAt(i,col);} scene.add(bulbs);
-  W=makeWibbo(); scene.add(W.group); for(let i=0;i<5;i++) cups.push(makeCup()); duck=makeDuck();
+  W=makeWibbo(); scene.add(W.group); for(let i=0;i<5;i++) cups.push(makeCup()); duck=makeDuck(scene);
   for(const f of ['strawberry','icecream','watermelon','jelly']){const g=FOODS[f](); g.visible=false; scene.add(g); foods.push(g);}
   digits=['1','2','3'].map(s=>makeWord(scene,font,s,'#ffe14d','#6a1fd0',9,1.05));
   lv=[['LEVEL 1','#ffffff','#3a0fa0',3.4],['LEVEL 2','#ffffff','#a83200',3.4],['IMPOSSIBLE!','#ffe14d','#c4007a',3.7]].map(a=>makeWord(scene,font,a[0],a[1],a[2],a[3]));

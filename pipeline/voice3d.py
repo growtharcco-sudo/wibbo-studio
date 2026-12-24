@@ -9,7 +9,7 @@ def make(ep, out):
     from kokoro_onnx import Kokoro
     k = Kokoro(*voice.ensure_model()); tmp = tempfile.mkdtemp(); t = 0; B = {}; clips = []
     for b in ep["beats"]:
-        t = B[b["after"][0]]["t0"] + b["after"][1] if "after" in b else t + b.get("pause", 0.2); d = dict(t0=t)
+        t = b["at"] if "at" in b else B[b["after"][0]]["t0"] + b["after"][1] if "after" in b else t + b.get("pause", 0.2); d = dict(t0=t)
         if "hold" in b: t += b["hold"]
         else:
             v = kit.VOICES[b["by"]]; a, sr = k.create(b["say"], voice=v["voice"], speed=b.get("speed", 1.05 if b["by"] == "narrator" else v["speed"]), lang="en-us")

@@ -1,0 +1,19 @@
+{
+ "id": "130_freeze_dance", "series": "Freeze Dance", "page": "dance.html",
+ "parts": [["groove", 0, 2.5], ["jump", 2.5, 6.0], ["freeze", 6.0, 8.0], ["spin", 8.0, 11.5], ["freeze", 11.5, 14.0], ["wiggle", 14.0, 17.5], ["freeze", 17.5, 22.5], ["groove", 22.5, 26.0]],
+ "beats": [
+  {"id": "hook", "by": "narrator", "say": "When the music stops, freeze!", "cap": "When the|music STOPS...|FREEZE!", "at": 0.1},
+  {"id": "m1", "by": "narrator", "say": "Jump! Jump! Jump!", "at": 2.5},
+  {"id": "f1", "by": "narrator", "say": "Freeze!", "at": 6.2},
+  {"id": "m2", "by": "narrator", "say": "Spin! Spin! Spin!", "at": 8.0},
+  {"id": "f2", "by": "narrator", "say": "Freeze!", "at": 11.7},
+  {"id": "still", "by": "narrator", "say": "Don't move!", "cap": "Don't MOVE!", "at": 12.55},
+  {"id": "m3", "by": "narrator", "say": "Wiggle! Wiggle! Wiggle!", "at": 14.0},
+  {"id": "f3", "by": "narrator", "say": "Freeze!", "at": 17.7},
+  {"id": "ah", "by": "wibbo", "say": "Ah... ah...", "at": 19.0},
+  {"id": "choo", "by": "wibbo", "say": "Ah choo!", "cap": "ACHOO!", "at": 20.2},
+  {"id": "no", "by": "narrator", "say": "No, Wibbo!", "at": 21.45},
+  {"id": "ask", "by": "narrator", "say": "Did you freeze?", "cap": "Did YOU|FREEZE?", "at": 23.3}
+ ],
+ "end_at": 26.0
+}
