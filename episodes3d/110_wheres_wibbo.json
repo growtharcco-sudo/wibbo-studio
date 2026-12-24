@@ -1,0 +1,32 @@
+{
+ "id": "110_wheres_wibbo", "series": "Where's Wibbo", "page": "cups.html", "audio": "audio3d_cups.py",
+ "beats": [
+  {"id": "hook", "by": "narrator", "say": "Keep your eyes on Wibbo!", "cap": "Keep your EYES|on WIBBO!", "pause": 0.1},
+  {"id": "hi", "by": "wibbo", "say": "Find me!", "pause": 0.05},
+  {"id": "d1", "hold": 0.4, "pause": 0.0},
+  {"id": "s1", "hold": 2.25, "pause": 0.1},
+  {"id": "a1", "by": "narrator", "say": "One, two, or three?", "cap": "1, 2 or 3?", "pause": 0.1},
+  {"id": "k1", "hold": 0.85, "pause": 0.0},
+  {"id": "v1", "by": "narrator", "say": "Number three!", "pause": 0.0},
+  {"id": "h1", "by": "wibbo", "say": "You found me!", "cap": "YOU|FOUND ME!", "pause": 0.05},
+  {"id": "n2", "by": "narrator", "say": "Now, faster!", "cap": "Now FASTER!", "pause": 0.15},
+  {"id": "d2", "hold": 0.4, "pause": 0.0},
+  {"id": "s2", "hold": 2.45, "pause": 0.1},
+  {"id": "a2", "by": "narrator", "say": "One, two, or three?", "cap": "1, 2 or 3?", "pause": 0.05},
+  {"id": "k2", "hold": 0.7, "pause": 0.0},
+  {"id": "v2", "by": "narrator", "say": "Number one!", "pause": 0.0},
+  {"id": "h2", "by": "wibbo", "say": "Wow! You're good!", "cap": "Wow! You're|GOOD!", "pause": 0.05},
+  {"id": "n3", "by": "narrator", "say": "Now, super fast!", "cap": "Now SUPER|FAST!", "pause": 0.15},
+  {"id": "d3", "hold": 0.5, "pause": 0.0},
+  {"id": "s3", "hold": 3.15, "pause": 0.1},
+  {"id": "a3", "by": "narrator", "say": "Where is Wibbo?", "cap": "Where is|WIBBO?", "pause": 0.05},
+  {"id": "k3", "hold": 0.7, "pause": 0.0},
+  {"id": "v3", "by": "duck", "say": "Quack! Quack!", "cap": "QUACK?!", "pause": 0.12},
+  {"id": "n4", "by": "narrator", "say": "That's not Wibbo!", "cap": "That's NOT|WIBBO!", "pause": 0.15},
+  {"id": "boo", "by": "wibbo", "say": "Hello! Up here!", "pause": 0.55},
+  {"id": "no", "by": "narrator", "say": "No, Wibbo!", "pause": 0.12},
+  {"id": "fall", "hold": 0.6, "pause": 0.0},
+  {"id": "ask", "by": "narrator", "say": "Did you see him escape?", "cap": "Did you SEE|him ESCAPE?", "pause": 0.1}
+ ],
+ "end_at": 29.5
+}

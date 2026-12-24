@@ -13,7 +13,7 @@ def page(p, ep, tm, port):
     b = p.chromium.launch(args=["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"])
     pg = b.new_page(viewport={"width": 1080, "height": 1920}); errs = []
     pg.on("pageerror", lambda e: errs.append(str(e))); pg.on("console", lambda m: errs.append(m.text) if m.type == "error" else None)
-    pg.goto(f"http://127.0.0.1:{port}/index.html"); pg.wait_for_function("window.loaded===true", timeout=60000)
+    pg.goto(f"http://127.0.0.1:{port}/{ep.get('page','index.html')}"); pg.wait_for_function("window.loaded===true", timeout=60000)
     pg.evaluate("([e,t])=>setData(e,t)", [ep, tm]); pg.set_default_timeout(120000); pg.evaluate("render(0)")
     if [e for e in errs if "favicon" not in e and "404" not in e]: raise SystemExit("ENGINE ERROR: " + "\n".join(errs)[:3000])
     return b, pg
