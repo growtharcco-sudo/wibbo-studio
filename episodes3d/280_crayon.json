@@ -1,0 +1,18 @@
+{
+ "id": "280_crayon", "series": "Magic Crayon", "page": "crayon.html",
+ "draw": [[0.9, 3.5], [6.1, 8.7], [11.2, 13.5], [16.9, 19.5]],
+ "beats": [
+  {"id": "hook", "by": "narrator", "say": "What is he drawing?", "cap": "What is he|DRAWING?", "at": 0.1},
+  {"id": "a1", "by": "narrator", "say": "A balloon!", "cap": "A BALLOON!", "at": 3.85},
+  {"id": "q2", "by": "narrator", "say": "And this?", "cap": "And THIS?", "at": 6.0},
+  {"id": "a2", "by": "narrator", "say": "A car!", "cap": "A CAR!", "at": 9.05},
+  {"id": "q3", "by": "narrator", "say": "What about this?", "cap": "What about|THIS?", "at": 11.1},
+  {"id": "a3", "by": "narrator", "say": "A cloud!", "cap": "A CLOUD!", "at": 13.85},
+  {"id": "wet", "by": "wibbo", "say": "I'm soaking wet!", "cap": "I'm soaking|WET!", "at": 15.3},
+  {"id": "q4", "by": "narrator", "say": "And who is this?", "cap": "And WHO|is this?", "at": 16.9},
+  {"id": "a4", "by": "narrator", "say": "Two Wibbos?", "cap": "TWO Wibbos?!", "at": 19.75},
+  {"id": "no", "by": "narrator", "say": "No, Wibbo!", "at": 20.95},
+  {"id": "ask", "by": "narrator", "say": "What should he draw next?", "cap": "What should he|DRAW next?", "at": 22.4}
+ ],
+ "end_at": 26.0
+}
