@@ -1,0 +1,19 @@
+{
+ "id": "210_claw_machine", "series": "Claw Machine", "page": "claw.html",
+ "beats": [
+  {"id": "hook", "by": "narrator", "say": "Can Wibbo win the star?", "cap": "Can Wibbo win|the STAR?", "at": 0.1},
+  {"id": "t1", "by": "narrator", "say": "Try number one!", "cap": "TRY 1", "at": 2.1},
+  {"id": "slip", "by": "wibbo", "say": "Oh no!", "cap": "OH NO!", "at": 5.6},
+  {"id": "t2", "by": "narrator", "say": "Try number two!", "cap": "TRY 2", "at": 6.8},
+  {"id": "sock", "by": "narrator", "say": "A stinky sock!", "cap": "A STINKY|SOCK!", "at": 9.0},
+  {"id": "eww", "by": "wibbo", "say": "Yucky!", "cap": "YUCKY!", "at": 11.45},
+  {"id": "where", "by": "narrator", "say": "Where is Wibbo?", "cap": "Where is|WIBBO?", "at": 12.7},
+  {"id": "in", "by": "narrator", "say": "He's inside!", "cap": "He's INSIDE!", "at": 14.4},
+  {"id": "no", "by": "narrator", "say": "No, Wibbo!", "at": 15.5},
+  {"id": "whee", "by": "wibbo", "say": "Wheee!", "cap": "WHEEE!", "at": 17.1},
+  {"id": "win", "by": "wibbo", "say": "I got it!", "cap": "I GOT IT!", "at": 20.0},
+  {"id": "ask", "by": "narrator", "say": "What do you want to win?", "cap": "What do YOU|want to WIN?", "at": 21.7},
+  {"id": "again", "by": "wibbo", "say": "Again!", "cap": "AGAIN!", "at": 24.0}
+ ],
+ "end_at": 26.0
+}
