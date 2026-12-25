@@ -1,0 +1,15 @@
+{
+ "id": "230_dont_wake", "series": "Shh!", "page": "lion.html",
+ "beats": [
+  {"id": "hook", "by": "narrator", "say": "Shh! Don't wake the lion!", "cap": "Shh! Don't wake|the LION!", "at": 0.1},
+  {"id": "fr", "by": "narrator", "say": "Freeze!", "cap": "FREEZE!", "at": 4.95},
+  {"id": "ah", "by": "wibbo", "say": "I'm going to sneeze!", "cap": "I'm going to|SNEEZE!", "at": 8.3},
+  {"id": "dont", "by": "narrator", "say": "Oh no! Hold it!", "cap": "HOLD IT!", "at": 9.55},
+  {"id": "cho", "by": "duck", "say": "Achoo!", "cap": "ACHOO!", "at": 10.65},
+  {"id": "got", "by": "narrator", "say": "He got the cookie!", "cap": "He got the|COOKIE!", "at": 14.1},
+  {"id": "no", "by": "narrator", "say": "No, Wibbo!", "at": 15.5},
+  {"id": "pls", "by": "wibbo", "say": "Cookie, please?", "cap": "COOKIE, please?", "pitch": 0.72, "at": 18.9},
+  {"id": "ask", "by": "narrator", "say": "Did you stay quiet?", "cap": "Did YOU stay|QUIET?", "at": 21.9}
+ ],
+ "end_at": 26.0
+}
