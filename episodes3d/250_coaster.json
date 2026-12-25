@@ -1,0 +1,19 @@
+{
+ "id": "250_coaster", "series": "Ride Along", "page": "coaster.html",
+ "beats": [
+  {"id": "hook", "by": "narrator", "say": "Hold on tight!", "cap": "Hold on|TIGHT!", "at": 0.1},
+  {"id": "up", "by": "narrator", "say": "Hands up!", "cap": "HANDS UP!", "at": 2.3},
+  {"id": "whee", "by": "wibbo", "say": "Wheee!", "cap": "WHEEE!", "at": 4.7},
+  {"id": "left", "by": "narrator", "say": "Lean left!", "cap": "Lean LEFT!", "at": 7.1},
+  {"id": "right", "by": "narrator", "say": "Lean right!", "cap": "Lean RIGHT!", "at": 9.2},
+  {"id": "duck", "by": "narrator", "say": "Duck!", "cap": "DUCK!", "at": 11.35},
+  {"id": "yes", "by": "duck", "say": "Who, me?", "cap": "Who, ME?", "at": 12.1},
+  {"id": "yum", "by": "wibbo", "say": "Yummy!", "cap": "YUMMY!", "at": 13.35},
+  {"id": "loop", "by": "narrator", "say": "Upside down!", "cap": "Upside|DOWN!", "at": 14.45},
+  {"id": "btn", "by": "wibbo", "say": "Big red button!", "cap": "Big red|BUTTON!", "at": 16.95},
+  {"id": "no", "by": "narrator", "say": "No, Wibbo!", "at": 18.35},
+  {"id": "again", "by": "wibbo", "say": "Again!", "cap": "AGAIN!", "at": 21.1},
+  {"id": "ask", "by": "narrator", "say": "Do you want to ride again?", "cap": "Want to ride|AGAIN?", "at": 22.4}
+ ],
+ "end_at": 26.0
+}
