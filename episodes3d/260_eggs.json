@@ -1,0 +1,16 @@
+{
+ "id": "260_eggs", "series": "Surprise Eggs", "page": "eggs.html",
+ "claps": [[2.6, 3.2, 3.8], [7.7, 8.3, 8.9], [15.9, 16.5, 17.1]], "hatch": [4.3, 9.5, 18.0],
+ "beats": [
+  {"id": "hook", "by": "narrator", "say": "Clap to hatch the egg!", "cap": "CLAP to hatch|the EGG!", "at": 0.1},
+  {"id": "b1", "by": "narrator", "say": "A little duckling!", "cap": "A little|DUCKLING!", "at": 4.7},
+  {"id": "e2", "by": "narrator", "say": "A big egg!", "cap": "A BIG egg!", "at": 6.55},
+  {"id": "b2", "by": "narrator", "say": "A tiny turtle!", "cap": "A tiny|TURTLE!", "at": 10.3},
+  {"id": "e3", "by": "narrator", "say": "A tiny egg!", "cap": "A TINY egg!", "at": 12.7},
+  {"id": "no", "by": "narrator", "say": "No, Wibbo!", "at": 14.3},
+  {"id": "b3", "by": "narrator", "say": "A giant dinosaur!", "cap": "A GIANT|DINOSAUR!", "at": 18.5},
+  {"id": "mama", "by": "wibbo", "say": "Mama!", "cap": "MAMA!", "pitch": 0.85, "at": 20.2},
+  {"id": "ask", "by": "narrator", "say": "Which baby do you like best?", "cap": "Which BABY do|YOU like best?", "at": 21.9}
+ ],
+ "end_at": 26.0
+}
