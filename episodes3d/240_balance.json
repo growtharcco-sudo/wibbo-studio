@@ -1,0 +1,19 @@
+{
+ "id": "240_balance", "series": "Balance", "page": "balance.html",
+ "drops": [2.2, 3.05, 3.9, 4.7, 5.45, 6.2, 6.9, 7.6, 8.4, 9.3],
+ "beats": [
+  {"id": "hook", "by": "narrator", "say": "How many can he balance?", "cap": "How many can|he BALANCE?", "at": 0.1},
+  {"id": "n1", "by": "narrator", "say": "One!", "at": 2.2}, {"id": "n2", "by": "narrator", "say": "Two!", "at": 3.05},
+  {"id": "n3", "by": "narrator", "say": "Three!", "at": 3.9}, {"id": "n4", "by": "narrator", "say": "Four!", "at": 4.7},
+  {"id": "n5", "by": "narrator", "say": "Five!", "at": 5.45}, {"id": "n6", "by": "narrator", "say": "Number six!", "at": 6.1},
+  {"id": "n7", "by": "narrator", "say": "Seven!", "at": 6.9}, {"id": "n8", "by": "narrator", "say": "Eight!", "at": 7.6},
+  {"id": "n9", "by": "narrator", "say": "Nine!", "at": 8.4}, {"id": "n10", "by": "narrator", "say": "Ten!", "at": 9.3},
+  {"id": "tall", "by": "wibbo", "say": "I did it!", "cap": "I DID IT!", "at": 10.7},
+  {"id": "dont", "by": "narrator", "say": "Nobody move!", "cap": "Nobody MOVE!", "at": 12.4},
+  {"id": "uh", "by": "wibbo", "say": "Oh no!", "cap": "OH NO!", "at": 15.7},
+  {"id": "no", "by": "narrator", "say": "No, Wibbo!", "at": 18.0},
+  {"id": "tada", "by": "wibbo", "say": "I still have one!", "cap": "I still have|ONE!", "at": 20.0},
+  {"id": "ask", "by": "narrator", "say": "How many can you count?", "cap": "How many can|YOU count?", "at": 22.0}
+ ],
+ "end_at": 26.0
+}
