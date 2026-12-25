@@ -1,0 +1,17 @@
+{
+ "id": "220_magic_lift", "series": "Magic Doors", "page": "lift.html",
+ "beats": [
+  {"id": "hook", "by": "narrator", "say": "What is behind the doors?", "cap": "What's behind|the DOORS?", "at": 0.1},
+  {"id": "f1", "by": "narrator", "say": "Floor one!", "cap": "FLOOR 1", "at": 2.3},
+  {"id": "w1", "by": "wibbo", "say": "Snow! So cold!", "cap": "SO COLD!", "at": 3.9},
+  {"id": "f2", "by": "narrator", "say": "Floor two!", "cap": "FLOOR 2", "at": 6.6},
+  {"id": "w2", "by": "narrator", "say": "Under the sea!", "cap": "Under the|SEA!", "at": 8.1},
+  {"id": "f3", "by": "narrator", "say": "Floor three!", "cap": "FLOOR 3", "at": 10.8},
+  {"id": "w3", "by": "wibbo", "say": "Jelly! Boing! Boing!", "cap": "JELLY! BOING!", "at": 12.2},
+  {"id": "all", "by": "narrator", "say": "Not all the buttons!", "cap": "Not ALL|the BUTTONS!", "at": 15.7},
+  {"id": "no", "by": "narrator", "say": "No, Wibbo!", "at": 17.2},
+  {"id": "sp", "by": "wibbo", "say": "Wow! Space!", "cap": "WOW! SPACE!", "at": 20.1},
+  {"id": "ask", "by": "narrator", "say": "Which floor do you want?", "cap": "Which FLOOR|do YOU want?", "at": 22.0}
+ ],
+ "end_at": 26.0
+}
