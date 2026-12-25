@@ -1,0 +1,17 @@
+{
+ "id": "270_rescue", "series": "To the Rescue", "page": "rescue.html",
+ "beats": [
+  {"id": "hook", "by": "narrator", "say": "Who can help the kitty?", "cap": "Who can help|the KITTY?", "at": 0.1},
+  {"id": "v1", "by": "narrator", "say": "The digger?", "cap": "The DIGGER?", "at": 2.2},
+  {"id": "oops", "by": "narrator", "say": "Oops! Wrong one!", "cap": "OOPS!", "at": 4.8},
+  {"id": "v2", "by": "narrator", "say": "The helicopter?", "cap": "The|HELICOPTER?", "at": 6.9},
+  {"id": "wind", "by": "narrator", "say": "Too windy!", "cap": "Too WINDY!", "at": 9.0},
+  {"id": "v3", "by": "narrator", "say": "The fire truck!", "cap": "The FIRE|TRUCK!", "at": 11.6},
+  {"id": "up", "by": "wibbo", "say": "Going up!", "cap": "Going UP!", "at": 13.6},
+  {"id": "yay", "by": "narrator", "say": "You did it!", "cap": "You DID it!", "at": 16.5},
+  {"id": "no", "by": "narrator", "say": "No, Wibbo!", "at": 19.0},
+  {"id": "help", "by": "wibbo", "say": "Help me!", "cap": "HELP ME!", "at": 20.6},
+  {"id": "ask", "by": "narrator", "say": "Who can help Wibbo?", "cap": "Who can help|WIBBO?", "at": 22.1}
+ ],
+ "end_at": 26.0
+}
