@@ -1,0 +1,14 @@
+{
+ "id": "290_yawn", "series": "Try not to yawn", "page": "yawn.html",
+ "yawns": [3.3, 5.5, 10.9, 13.9, 18.9],
+ "beats": [
+  {"id": "hook", "by": "narrator", "say": "Try not to yawn!", "cap": "Try not to|YAWN!", "at": 0.1},
+  {"id": "ns", "by": "wibbo", "say": "I'm not sleepy!", "cap": "I'm NOT sleepy!", "at": 1.7},
+  {"id": "jump", "by": "wibbo", "say": "Not sleepy!", "cap": "Not SLEEPY!", "at": 7.9},
+  {"id": "no", "by": "narrator", "say": "No, Wibbo!", "at": 9.35},
+  {"id": "moon", "by": "narrator", "say": "Even the moon!", "cap": "Even the|MOON!", "at": 15.6},
+  {"id": "ns2", "by": "wibbo", "say": "I'm not...", "cap": "I'm not...", "pitch": 0.92, "at": 17.3},
+  {"id": "ask", "by": "narrator", "say": "Did you yawn?", "cap": "Did YOU|YAWN?", "at": 22.0}
+ ],
+ "end_at": 26.0
+}
