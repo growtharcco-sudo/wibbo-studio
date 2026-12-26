@@ -1,0 +1,18 @@
+{
+ "id": "300_fit", "series": "Can he fit", "page": "fit.html",
+ "hits": [4.6, 9.2, 13.6, 18.2],
+ "beats": [
+  {"id": "hook", "by": "narrator", "say": "Can Wibbo fit?", "cap": "Can Wibbo|FIT?", "at": 0.1},
+  {"id": "p1", "by": "narrator", "say": "Make a star!", "cap": "Make a STAR!", "at": 2.0},
+  {"id": "y1", "by": "wibbo", "say": "Yes!", "cap": "YES!", "at": 5.0},
+  {"id": "p2", "by": "narrator", "say": "Go tall!", "cap": "Go TALL!", "at": 6.7},
+  {"id": "y2", "by": "wibbo", "say": "Yes!", "cap": "YES!", "at": 9.6},
+  {"id": "p3", "by": "narrator", "say": "Go flat!", "cap": "Go FLAT!", "at": 11.1},
+  {"id": "y3", "by": "wibbo", "say": "Easy!", "cap": "EASY!", "at": 14.0},
+  {"id": "p4", "by": "narrator", "say": "What shape is this?", "cap": "What SHAPE|is this?", "at": 15.3},
+  {"id": "oh", "by": "wibbo", "say": "Oh no!", "cap": "OH NO!", "at": 17.1},
+  {"id": "no", "by": "narrator", "say": "No, Wibbo!", "at": 19.4},
+  {"id": "ask", "by": "narrator", "say": "Can you make the shapes?", "cap": "Can YOU make|the SHAPES?", "at": 22.2}
+ ],
+ "end_at": 26.0
+}
