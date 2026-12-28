@@ -1,0 +1,23 @@
+{
+ "id": "320_memory", "series": "Remember", "page": "memory.html",
+ "rounds": [
+  {"order": ["duck", "lion"], "show": [1.8, 2.55], "ask": [4.5, 5.1], "ans": [5.8, 6.4], "end": 7.8},
+  {"order": ["cat", "wibbo", "duck"], "show": [8.2, 8.9, 9.6], "ask": [11.6, 12.2, 12.8], "ans": [13.5, 14.1, 14.7], "end": 16.1},
+  {"order": ["lion", "duck", "cat", "lion"], "show": [16.4, 16.95, 17.5, 18.05], "ask": [], "ans": [], "end": 24.6}
+ ],
+ "crazy": [["lion", 19.5], ["cat", 19.85], ["duck", 20.2], ["wibbo", 20.55]],
+ "beats": [
+  {"id": "hook", "by": "narrator", "say": "Can you remember?", "cap": "Can YOU|REMEMBER?", "at": 0.1},
+  {"id": "t1", "by": "narrator", "say": "Your turn! Who came first?", "cap": "Who came|FIRST?", "at": 3.25},
+  {"id": "y1", "by": "narrator", "say": "Yes!", "cap": "YES!", "at": 6.95},
+  {"id": "me1", "by": "wibbo", "say": "Me!", "at": 8.95},
+  {"id": "t2", "by": "narrator", "say": "Your turn!", "cap": "YOUR turn!", "at": 10.5},
+  {"id": "me2", "by": "wibbo", "say": "Me!", "at": 14.15},
+  {"id": "y2", "by": "narrator", "say": "Well done!", "cap": "WELL DONE!", "at": 15.2},
+  {"id": "t3", "by": "narrator", "say": "Your turn!", "cap": "YOUR turn!", "at": 18.7},
+  {"id": "me3", "by": "wibbo", "say": "Me! Me! Me! Me!", "cap": "ME! ME! ME!", "at": 19.6},
+  {"id": "no", "by": "narrator", "say": "No, Wibbo!", "at": 21.0},
+  {"id": "ask", "by": "narrator", "say": "Who was first this time?", "cap": "Who was FIRST|this time?", "at": 22.5}
+ ],
+ "end_at": 26.0
+}
