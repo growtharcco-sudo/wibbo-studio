@@ -12,7 +12,7 @@ def make(ep, out):
         t = b["at"] if "at" in b else B[b["after"][0]]["t0"] + b["after"][1] if "after" in b else t + b.get("pause", 0.2); d = dict(t0=t)
         if "hold" in b: t += b["hold"]
         else:
-            v = kit.VOICES[b["by"]]; a, sr = k.create(b["say"], voice=v["voice"], speed=b.get("speed", 1.05 if b["by"] == "narrator" else v["speed"]), lang="en-us")
+            v = ep.get("cast", {}).get(b["by"]) or kit.VOICES[b["by"]]; a, sr = k.create(b["say"], voice=v["voice"], speed=b.get("speed", 1.05 if b["by"] == "narrator" else v["speed"]), lang="en-us")
             a = voice._trim(a)
             if v.get("fx"):
                 p, q = tmp + "/a.wav", tmp + "/b.wav"; sf.write(p, a, sr); fx = v["fx"]
@@ -25,10 +25,13 @@ def make(ep, out):
     tr = {"wibbo": np.zeros(n), "other": np.zeros(n)}
     for by, s, a in clips:
         i = int(s * SR); x = tr["wibbo" if by == "wibbo" else "other"]; m = min(len(a), n - i); x[i:i + m] += a[:m]
-    hop = SR // FPS; w = tr["wibbo"]; e = np.array([np.sqrt(np.mean(w[i:i + hop] ** 2)) for i in range(0, n - hop, hop)])
-    e = np.convolve(np.clip(e / (np.percentile(e[e > .005], 85)) - .1, 0, 1), [.2, .6, .2], "same")
+    hop = SR // FPS
+    def lips(w):
+        e = np.array([np.sqrt(np.mean(w[i:i + hop] ** 2)) for i in range(0, n - hop, hop)]); q = e[e > .005]
+        return np.convolve(np.clip(e / (np.percentile(q, 85) if len(q) else 1) - .1, 0, 1), [.2, .6, .2], "same")
+    e = lips(tr["wibbo"]); e2 = lips(tr["other"])
     os.makedirs(out, exist_ok=True); np.savez(out + "/voice.npz", **tr)
-    json.dump({"beats": B, "total": total, "lips": [round(float(x), 3) for x in e]}, open(out + "/timing.json", "w"))
+    json.dump({"beats": B, "total": total, "lips": [round(float(x), 3) for x in e], "lips2": [round(float(x), 3) for x in e2]}, open(out + "/timing.json", "w"))
     return B, total
 
 if __name__ == "__main__":

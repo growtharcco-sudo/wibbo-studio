@@ -1,0 +1,238 @@
+{
+ "id": "L01_whose_egg_s3",
+ "series": "Wibbo Stories",
+ "page": "story2.html",
+ "scene": "robin",
+ "size": [
+  1920,
+  1080
+ ],
+ "cast": {
+  "duck": {
+   "voice": "af_bella",
+   "speed": 0.85,
+   "fx": "rubberband=pitch=1.35:formant=shifted:pitchq=quality"
+  },
+  "turtle": {
+   "voice": "bf_emma",
+   "speed": 0.8,
+   "fx": "rubberband=pitch=0.9:formant=shifted:pitchq=quality"
+  },
+  "bird": {
+   "voice": "bf_lily",
+   "speed": 0.92,
+   "fx": "rubberband=pitch=1.42:formant=shifted:pitchq=quality"
+  },
+  "kitty": {
+   "voice": "af_sky",
+   "speed": 0.92,
+   "fx": "rubberband=pitch=1.24:formant=shifted:pitchq=quality"
+  },
+  "mama": {
+   "voice": "af_kore",
+   "speed": 0.8,
+   "fx": "rubberband=pitch=0.82:formant=shifted:pitchq=quality"
+  },
+  "baby": {
+   "voice": "af_bella",
+   "speed": 0.82,
+   "fx": "rubberband=pitch=1.75:formant=shifted:pitchq=quality"
+  }
+ },
+ "beats": [
+  {
+   "id": "song",
+   "hold": 2.6,
+   "pause": 0
+  },
+  {
+   "id": "n1",
+   "by": "narrator",
+   "say": "Then they heard a song, up in the big tree.",
+   "pause": 0.1,
+   "speed": 0.92
+  },
+  {
+   "id": "w1",
+   "by": "wibbo",
+   "say": "Hello, little bird! Is this your egg?",
+   "pause": 0.9
+  },
+  {
+   "id": "b1",
+   "by": "bird",
+   "say": "Come and see my nest!",
+   "pause": 0.7
+  },
+  {
+   "id": "n2",
+   "by": "narrator",
+   "say": "Let's count the eggs, together.",
+   "pause": 1.1,
+   "speed": 0.92
+  },
+  {
+   "id": "c1",
+   "by": "narrator",
+   "say": "One.",
+   "pause": 0.8,
+   "speed": 0.92
+  },
+  {
+   "id": "c2",
+   "by": "narrator",
+   "say": "Two.",
+   "pause": 0.9,
+   "speed": 0.92
+  },
+  {
+   "id": "c3",
+   "by": "narrator",
+   "say": "Three!",
+   "pause": 0.9,
+   "speed": 0.92
+  },
+  {
+   "id": "b2",
+   "by": "bird",
+   "say": "My eggs are blue, and very small.",
+   "pause": 0.9
+  },
+  {
+   "id": "w2",
+   "by": "wibbo",
+   "say": "Will this egg fit too?",
+   "pause": 0.9
+  },
+  {
+   "id": "lift",
+   "hold": 1.7,
+   "pause": 0
+  },
+  {
+   "id": "d1",
+   "by": "duck",
+   "say": "No, Wibbo!",
+   "pause": 0.1
+  },
+  {
+   "id": "n3",
+   "by": "narrator",
+   "say": "That egg is much too big for a tiny nest!",
+   "pause": 0.7,
+   "speed": 0.92
+  },
+  {
+   "id": "w3",
+   "by": "wibbo",
+   "say": "Oops! Sorry, little bird.",
+   "pause": 0.7
+  },
+  {
+   "id": "n4",
+   "by": "narrator",
+   "say": "So, is it the bird's egg?",
+   "pause": 1.0,
+   "speed": 0.92
+  },
+  {
+   "id": "think",
+   "hold": 2.2,
+   "pause": 0
+  },
+  {
+   "id": "n5",
+   "by": "narrator",
+   "say": "No! Not the bird's egg.",
+   "pause": 0.2,
+   "speed": 0.92
+  },
+  {
+   "id": "b3",
+   "by": "bird",
+   "say": "Keep looking! You can do it!",
+   "pause": 0.7
+  },
+  {
+   "id": "out",
+   "hold": 1.8,
+   "pause": 0
+  }
+ ],
+ "music": [
+  [
+   0,
+   "walk"
+  ],
+  [
+   "n2",
+   "wonder"
+  ],
+  [
+   "lift",
+   "hush"
+  ],
+  [
+   "n3",
+   "walk"
+  ]
+ ],
+ "caps": [
+  {
+   "at": [
+    "c1",
+    0
+   ],
+   "text": "1",
+   "x": 560,
+   "y": 260,
+   "size": 230,
+   "until": "b2"
+  },
+  {
+   "at": [
+    "c2",
+    0
+   ],
+   "text": "2",
+   "x": 960,
+   "y": 260,
+   "size": 230,
+   "until": "b2"
+  },
+  {
+   "at": [
+    "c3",
+    0
+   ],
+   "text": "3",
+   "x": 1360,
+   "y": 260,
+   "size": 230,
+   "until": "b2"
+  },
+  {
+   "at": [
+    "think",
+    0.1
+   ],
+   "text": "?",
+   "x": 960,
+   "y": 190,
+   "size": 230,
+   "until": "n5"
+  },
+  {
+   "at": [
+    "n5",
+    0.05
+   ],
+   "text": "No!",
+   "x": 420,
+   "y": 260,
+   "size": 210,
+   "until": "b3"
+  }
+ ],
+ "tail": 0
+}

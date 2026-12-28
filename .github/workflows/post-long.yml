@@ -1,0 +1,35 @@
+name: Post long video (YouTube only)
+on:
+  push:
+    branches: [main]
+    paths: ["queue_long/**"]
+  workflow_dispatch:
+concurrency: { group: post-long, cancel-in-progress: false }
+permissions: { contents: write }
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: { ref: long-media, path: long-media }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q google-api-python-client google-auth pillow
+      - name: Upload
+        id: post
+        continue-on-error: true
+        env:
+          LONG_DIR: long-media
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_PRIVACY: ${{ vars.YT_PRIVACY || 'public' }}
+        run: python poster/post_long.py
+      - name: Save results
+        run: |
+          git config user.name wibbo-bot && git config user.email wibbo-bot@users.noreply.github.com
+          git add -A queue_long posted && git commit -q -m "long video result" && git pull -q --rebase origin main && git push -q || echo "nothing to save"
+      - if: steps.post.outcome == 'failure'
+        run: exit 1

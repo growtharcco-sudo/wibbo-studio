@@ -1,0 +1,245 @@
+{
+ "id": "L01_whose_egg_s7",
+ "series": "Wibbo Stories",
+ "page": "story2.html",
+ "scene": "mama",
+ "size": [
+  1920,
+  1080
+ ],
+ "cast": {
+  "duck": {
+   "voice": "af_bella",
+   "speed": 0.85,
+   "fx": "rubberband=pitch=1.35:formant=shifted:pitchq=quality"
+  },
+  "turtle": {
+   "voice": "bf_emma",
+   "speed": 0.8,
+   "fx": "rubberband=pitch=0.9:formant=shifted:pitchq=quality"
+  },
+  "bird": {
+   "voice": "bf_lily",
+   "speed": 0.92,
+   "fx": "rubberband=pitch=1.42:formant=shifted:pitchq=quality"
+  },
+  "kitty": {
+   "voice": "af_sky",
+   "speed": 0.92,
+   "fx": "rubberband=pitch=1.24:formant=shifted:pitchq=quality"
+  },
+  "mama": {
+   "voice": "af_kore",
+   "speed": 0.8,
+   "fx": "rubberband=pitch=0.82:formant=shifted:pitchq=quality"
+  },
+  "baby": {
+   "voice": "af_bella",
+   "speed": 0.82,
+   "fx": "rubberband=pitch=1.75:formant=shifted:pitchq=quality"
+  }
+ },
+ "beats": [
+  {
+   "id": "m1",
+   "by": "mama",
+   "say": "Hello, little ones. I have lost my egg.",
+   "pause": 1.4
+  },
+  {
+   "id": "w1",
+   "by": "wibbo",
+   "say": "You lost an egg?",
+   "pause": 0.8
+  },
+  {
+   "id": "m2",
+   "by": "mama",
+   "say": "Yes. It is big, and it has blue spots.",
+   "pause": 0.8
+  },
+  {
+   "id": "n1",
+   "by": "narrator",
+   "say": "Big, with blue spots? Whose egg is it?",
+   "pause": 1.0,
+   "speed": 0.92
+  },
+  {
+   "id": "think",
+   "hold": 2.4,
+   "pause": 0
+  },
+  {
+   "id": "w2",
+   "by": "wibbo",
+   "say": "It is your egg!",
+   "pause": 0.2
+  },
+  {
+   "id": "m3",
+   "by": "mama",
+   "say": "Oh! My baby! You kept my egg safe and warm!",
+   "pause": 1.0
+  },
+  {
+   "id": "tap",
+   "hold": 2.0,
+   "pause": 0
+  },
+  {
+   "id": "d1",
+   "by": "duck",
+   "say": "It is moving!",
+   "pause": 0.2
+  },
+  {
+   "id": "n2",
+   "by": "narrator",
+   "say": "The egg is hatching! Count with me!",
+   "pause": 0.7,
+   "speed": 0.92
+  },
+  {
+   "id": "c3",
+   "by": "narrator",
+   "say": "Three!",
+   "pause": 1.0,
+   "speed": 0.92
+  },
+  {
+   "id": "c2",
+   "by": "narrator",
+   "say": "Two!",
+   "pause": 0.9,
+   "speed": 0.92
+  },
+  {
+   "id": "c1",
+   "by": "narrator",
+   "say": "One!",
+   "pause": 0.9,
+   "speed": 0.92
+  },
+  {
+   "id": "hatch",
+   "hold": 2.8,
+   "pause": 0
+  },
+  {
+   "id": "ba1",
+   "by": "baby",
+   "say": "Mama!",
+   "pause": 0.3
+  },
+  {
+   "id": "m4",
+   "by": "mama",
+   "say": "Hello, my little one.",
+   "pause": 0.8
+  },
+  {
+   "id": "n3",
+   "by": "narrator",
+   "say": "A long, long time ago, baby dinosaurs hatched from eggs too.",
+   "pause": 1.2,
+   "speed": 0.92
+  },
+  {
+   "id": "ba2",
+   "by": "baby",
+   "say": "Wibbo!",
+   "pause": 1.2
+  },
+  {
+   "id": "w3",
+   "by": "wibbo",
+   "say": "Hello, baby!",
+   "pause": 0.8
+  },
+  {
+   "id": "m5",
+   "by": "mama",
+   "say": "Thank you, Wibbo. You are a very kind friend.",
+   "pause": 1.0
+  },
+  {
+   "id": "out",
+   "hold": 2.4,
+   "pause": 0
+  }
+ ],
+ "music": [
+  [
+   0,
+   "warm"
+  ],
+  [
+   "n1",
+   "wonder"
+  ],
+  [
+   "w2",
+   "warm"
+  ],
+  [
+   "tap",
+   "hush"
+  ],
+  [
+   "hatch",
+   "big"
+  ],
+  [
+   "ba1",
+   "warm"
+  ]
+ ],
+ "caps": [
+  {
+   "at": [
+    "think",
+    0.1
+   ],
+   "text": "?",
+   "x": 400,
+   "y": 300,
+   "size": 300,
+   "until": "w2"
+  },
+  {
+   "at": [
+    "c3",
+    0
+   ],
+   "text": "3",
+   "x": 380,
+   "y": 330,
+   "size": 330,
+   "until": "c2"
+  },
+  {
+   "at": [
+    "c2",
+    0
+   ],
+   "text": "2",
+   "x": 380,
+   "y": 330,
+   "size": 330,
+   "until": "c1"
+  },
+  {
+   "at": [
+    "c1",
+    0
+   ],
+   "text": "1",
+   "x": 380,
+   "y": 330,
+   "size": 330,
+   "until": "hatch"
+  }
+ ],
+ "tail": 0
+}

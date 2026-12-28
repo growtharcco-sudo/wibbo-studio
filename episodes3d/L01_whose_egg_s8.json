@@ -1,0 +1,140 @@
+{
+ "id": "L01_whose_egg_s8",
+ "series": "Wibbo Stories",
+ "page": "story2.html",
+ "scene": "home",
+ "size": [
+  1920,
+  1080
+ ],
+ "cast": {
+  "duck": {
+   "voice": "af_bella",
+   "speed": 0.85,
+   "fx": "rubberband=pitch=1.35:formant=shifted:pitchq=quality"
+  },
+  "turtle": {
+   "voice": "bf_emma",
+   "speed": 0.8,
+   "fx": "rubberband=pitch=0.9:formant=shifted:pitchq=quality"
+  },
+  "bird": {
+   "voice": "bf_lily",
+   "speed": 0.92,
+   "fx": "rubberband=pitch=1.42:formant=shifted:pitchq=quality"
+  },
+  "kitty": {
+   "voice": "af_sky",
+   "speed": 0.92,
+   "fx": "rubberband=pitch=1.24:formant=shifted:pitchq=quality"
+  },
+  "mama": {
+   "voice": "af_kore",
+   "speed": 0.8,
+   "fx": "rubberband=pitch=0.82:formant=shifted:pitchq=quality"
+  },
+  "baby": {
+   "voice": "af_bella",
+   "speed": 0.82,
+   "fx": "rubberband=pitch=1.75:formant=shifted:pitchq=quality"
+  }
+ },
+ "beats": [
+  {
+   "id": "n1",
+   "by": "narrator",
+   "say": "Wibbo kept the egg warm. He kept it dry. And he asked his friends for help.",
+   "pause": 1.4,
+   "speed": 0.92
+  },
+  {
+   "id": "n2",
+   "by": "narrator",
+   "say": "He did not give up!",
+   "pause": 0.8,
+   "speed": 0.92
+  },
+  {
+   "id": "w1",
+   "by": "wibbo",
+   "say": "Bye bye, baby!",
+   "pause": 1.2
+  },
+  {
+   "id": "ba1",
+   "by": "baby",
+   "say": "Bye bye, Wibbo!",
+   "pause": 0.7
+  },
+  {
+   "id": "w2",
+   "by": "wibbo",
+   "say": "Look, Duck! Another egg!",
+   "pause": 2.0
+  },
+  {
+   "id": "hug",
+   "hold": 1.0,
+   "pause": 0
+  },
+  {
+   "id": "d1",
+   "by": "duck",
+   "say": "No, Wibbo! That is a rock!",
+   "pause": 0.2
+  },
+  {
+   "id": "w3",
+   "by": "wibbo",
+   "say": "Oh. Hello, rock!",
+   "pause": 1.0
+  },
+  {
+   "id": "n3",
+   "by": "narrator",
+   "say": "Silly Wibbo. Smart kids!",
+   "pause": 1.3,
+   "speed": 0.92
+  },
+  {
+   "id": "n4",
+   "by": "narrator",
+   "say": "Bye bye!",
+   "pause": 0.8,
+   "speed": 0.92
+  },
+  {
+   "id": "out",
+   "hold": 5.0,
+   "pause": 0
+  }
+ ],
+ "music": [
+  [
+   0,
+   "warm"
+  ],
+  [
+   "w2",
+   "walk"
+  ],
+  [
+   "n3",
+   "warm"
+  ]
+ ],
+ "caps": [
+  {
+   "at": [
+    "n4",
+    0.5
+   ],
+   "text": "The End",
+   "x": 640,
+   "y": 220,
+   "size": 190,
+   "until": "out+3.9"
+  }
+ ],
+ "tail": 0
+}

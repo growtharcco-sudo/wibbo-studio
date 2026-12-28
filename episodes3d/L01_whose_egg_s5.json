@@ -1,0 +1,166 @@
+{
+ "id": "L01_whose_egg_s5",
+ "series": "Wibbo Stories",
+ "page": "story2.html",
+ "scene": "rain",
+ "size": [
+  1920,
+  1080
+ ],
+ "cast": {
+  "duck": {
+   "voice": "af_bella",
+   "speed": 0.85,
+   "fx": "rubberband=pitch=1.35:formant=shifted:pitchq=quality"
+  },
+  "turtle": {
+   "voice": "bf_emma",
+   "speed": 0.8,
+   "fx": "rubberband=pitch=0.9:formant=shifted:pitchq=quality"
+  },
+  "bird": {
+   "voice": "bf_lily",
+   "speed": 0.92,
+   "fx": "rubberband=pitch=1.42:formant=shifted:pitchq=quality"
+  },
+  "kitty": {
+   "voice": "af_sky",
+   "speed": 0.92,
+   "fx": "rubberband=pitch=1.24:formant=shifted:pitchq=quality"
+  },
+  "mama": {
+   "voice": "af_kore",
+   "speed": 0.8,
+   "fx": "rubberband=pitch=0.82:formant=shifted:pitchq=quality"
+  },
+  "baby": {
+   "voice": "af_bella",
+   "speed": 0.82,
+   "fx": "rubberband=pitch=1.75:formant=shifted:pitchq=quality"
+  }
+ },
+ "beats": [
+  {
+   "id": "n1",
+   "by": "narrator",
+   "say": "Then, the sky turned grey.",
+   "pause": 1.0,
+   "speed": 0.92
+  },
+  {
+   "id": "pl",
+   "by": "narrator",
+   "say": "Plip. Plop. Plip. Plop.",
+   "pause": 0.8,
+   "speed": 0.92
+  },
+  {
+   "id": "w1",
+   "by": "wibbo",
+   "say": "Oh no! Rain!",
+   "pause": 0.7
+  },
+  {
+   "id": "w2",
+   "by": "wibbo",
+   "say": "The egg must stay warm, and dry.",
+   "pause": 0.7
+  },
+  {
+   "id": "n2",
+   "by": "narrator",
+   "say": "So Wibbo found a big green leaf, and he held it over the egg.",
+   "pause": 0.8,
+   "speed": 0.92
+  },
+  {
+   "id": "n3",
+   "by": "narrator",
+   "say": "Wibbo got very, very wet.",
+   "pause": 1.2,
+   "speed": 0.92
+  },
+  {
+   "id": "n4",
+   "by": "narrator",
+   "say": "But the egg stayed nice and dry.",
+   "pause": 0.8,
+   "speed": 0.92
+  },
+  {
+   "id": "d1",
+   "by": "duck",
+   "say": "Here, Wibbo! Share my leaf!",
+   "pause": 1.0
+  },
+  {
+   "id": "w3",
+   "by": "wibbo",
+   "say": "Thank you, Duck!",
+   "pause": 1.0
+  },
+  {
+   "id": "n5",
+   "by": "narrator",
+   "say": "Soon, the rain stopped. And the stars came out.",
+   "pause": 1.6,
+   "speed": 0.92
+  },
+  {
+   "id": "w4",
+   "by": "wibbo",
+   "say": "Don't be scared, egg. We are here.",
+   "pause": 1.6
+  },
+  {
+   "id": "n6",
+   "by": "narrator",
+   "say": "And then, very quietly, they heard something.",
+   "pause": 1.2,
+   "speed": 0.92
+  },
+  {
+   "id": "tap",
+   "hold": 2.4,
+   "pause": 0
+  },
+  {
+   "id": "w5",
+   "by": "wibbo",
+   "say": "Ooh. The egg said good night!",
+   "pause": 0.2
+  },
+  {
+   "id": "n7",
+   "by": "narrator",
+   "say": "Good night, Wibbo. Good night, Duck. Good night, egg.",
+   "pause": 1.3,
+   "speed": 0.92
+  },
+  {
+   "id": "out",
+   "hold": 3.0,
+   "pause": 0
+  }
+ ],
+ "music": [
+  [
+   0,
+   "hush"
+  ],
+  [
+   "w1",
+   "sad"
+  ],
+  [
+   "d1",
+   "warm"
+  ],
+  [
+   "n5",
+   "lullaby"
+  ]
+ ],
+ "caps": [],
+ "tail": 0
+}

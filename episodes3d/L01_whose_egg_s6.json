@@ -1,0 +1,232 @@
+{
+ "id": "L01_whose_egg_s6",
+ "series": "Wibbo Stories",
+ "page": "story2.html",
+ "scene": "prints",
+ "size": [
+  1920,
+  1080
+ ],
+ "cast": {
+  "duck": {
+   "voice": "af_bella",
+   "speed": 0.85,
+   "fx": "rubberband=pitch=1.35:formant=shifted:pitchq=quality"
+  },
+  "turtle": {
+   "voice": "bf_emma",
+   "speed": 0.8,
+   "fx": "rubberband=pitch=0.9:formant=shifted:pitchq=quality"
+  },
+  "bird": {
+   "voice": "bf_lily",
+   "speed": 0.92,
+   "fx": "rubberband=pitch=1.42:formant=shifted:pitchq=quality"
+  },
+  "kitty": {
+   "voice": "af_sky",
+   "speed": 0.92,
+   "fx": "rubberband=pitch=1.24:formant=shifted:pitchq=quality"
+  },
+  "mama": {
+   "voice": "af_kore",
+   "speed": 0.8,
+   "fx": "rubberband=pitch=0.82:formant=shifted:pitchq=quality"
+  },
+  "baby": {
+   "voice": "af_bella",
+   "speed": 0.82,
+   "fx": "rubberband=pitch=1.75:formant=shifted:pitchq=quality"
+  }
+ },
+ "beats": [
+  {
+   "id": "n1",
+   "by": "narrator",
+   "say": "In the morning, Wibbo saw something very strange.",
+   "pause": 1.2,
+   "speed": 0.92
+  },
+  {
+   "id": "w1",
+   "by": "wibbo",
+   "say": "What is this?",
+   "pause": 1.0
+  },
+  {
+   "id": "n2",
+   "by": "narrator",
+   "say": "It was a footprint. A very, very big footprint!",
+   "pause": 0.8,
+   "speed": 0.92
+  },
+  {
+   "id": "n3",
+   "by": "narrator",
+   "say": "Let's count the footprints!",
+   "pause": 1.0,
+   "speed": 0.92
+  },
+  {
+   "id": "c1",
+   "by": "narrator",
+   "say": "One.",
+   "pause": 1.0,
+   "speed": 0.92
+  },
+  {
+   "id": "c2",
+   "by": "narrator",
+   "say": "Two.",
+   "pause": 1.0,
+   "speed": 0.92
+  },
+  {
+   "id": "c3",
+   "by": "narrator",
+   "say": "Three.",
+   "pause": 1.0,
+   "speed": 0.92
+  },
+  {
+   "id": "c4",
+   "by": "narrator",
+   "say": "Four.",
+   "pause": 1.0,
+   "speed": 0.92
+  },
+  {
+   "id": "c5",
+   "by": "narrator",
+   "say": "Five!",
+   "pause": 1.0,
+   "speed": 0.92
+  },
+  {
+   "id": "w2",
+   "by": "wibbo",
+   "say": "Who has such big feet?",
+   "pause": 1.1
+  },
+  {
+   "id": "b1",
+   "hold": 1.5,
+   "pause": 0
+  },
+  {
+   "id": "n4",
+   "by": "narrator",
+   "say": "Boom! Boom! The ground began to shake.",
+   "pause": 0.2,
+   "speed": 0.92
+  },
+  {
+   "id": "b2",
+   "hold": 1.2,
+   "pause": 0
+  },
+  {
+   "id": "d1",
+   "by": "duck",
+   "say": "Wibbo! Look up!",
+   "pause": 0.2
+  },
+  {
+   "id": "rev",
+   "hold": 2.6,
+   "pause": 0
+  },
+  {
+   "id": "n5",
+   "by": "narrator",
+   "say": "It was a dinosaur!",
+   "pause": 0.2,
+   "speed": 0.92
+  },
+  {
+   "id": "out",
+   "hold": 2.6,
+   "pause": 0
+  }
+ ],
+ "music": [
+  [
+   0,
+   "walk"
+  ],
+  [
+   "n1",
+   "wonder"
+  ],
+  [
+   "n3",
+   "walk"
+  ],
+  [
+   "w2",
+   "hush"
+  ],
+  [
+   "rev",
+   "big"
+  ]
+ ],
+ "caps": [
+  {
+   "at": [
+    "c1",
+    0
+   ],
+   "text": "1",
+   "x": 960,
+   "y": 200,
+   "size": 230,
+   "until": "c2"
+  },
+  {
+   "at": [
+    "c2",
+    0
+   ],
+   "text": "2",
+   "x": 960,
+   "y": 200,
+   "size": 230,
+   "until": "c3"
+  },
+  {
+   "at": [
+    "c3",
+    0
+   ],
+   "text": "3",
+   "x": 960,
+   "y": 200,
+   "size": 230,
+   "until": "c4"
+  },
+  {
+   "at": [
+    "c4",
+    0
+   ],
+   "text": "4",
+   "x": 960,
+   "y": 200,
+   "size": 230,
+   "until": "c5"
+  },
+  {
+   "at": [
+    "c5",
+    0
+   ],
+   "text": "5",
+   "x": 960,
+   "y": 200,
+   "size": 250,
+   "until": "c5+"
+  }
+ ],
+ "tail": 0
+}

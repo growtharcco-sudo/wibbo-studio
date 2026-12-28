@@ -1,0 +1,234 @@
+{
+ "id": "L01_whose_egg_s2",
+ "series": "Wibbo Stories",
+ "page": "story2.html",
+ "scene": "turtle",
+ "size": [
+  1920,
+  1080
+ ],
+ "cast": {
+  "duck": {
+   "voice": "af_bella",
+   "speed": 0.85,
+   "fx": "rubberband=pitch=1.35:formant=shifted:pitchq=quality"
+  },
+  "turtle": {
+   "voice": "bf_emma",
+   "speed": 0.8,
+   "fx": "rubberband=pitch=0.9:formant=shifted:pitchq=quality"
+  },
+  "bird": {
+   "voice": "bf_lily",
+   "speed": 0.92,
+   "fx": "rubberband=pitch=1.42:formant=shifted:pitchq=quality"
+  },
+  "kitty": {
+   "voice": "af_sky",
+   "speed": 0.92,
+   "fx": "rubberband=pitch=1.24:formant=shifted:pitchq=quality"
+  },
+  "mama": {
+   "voice": "af_kore",
+   "speed": 0.8,
+   "fx": "rubberband=pitch=0.82:formant=shifted:pitchq=quality"
+  },
+  "baby": {
+   "voice": "af_bella",
+   "speed": 0.82,
+   "fx": "rubberband=pitch=1.75:formant=shifted:pitchq=quality"
+  }
+ },
+ "beats": [
+  {
+   "id": "n1",
+   "by": "narrator",
+   "say": "Duck wanted to help. So off they went, all together.",
+   "pause": 1.0,
+   "speed": 0.92
+  },
+  {
+   "id": "w1",
+   "by": "wibbo",
+   "say": "Look! A turtle!",
+   "pause": 1.0
+  },
+  {
+   "id": "w2",
+   "by": "wibbo",
+   "say": "Hello, Turtle! Is this your egg?",
+   "pause": 1.0
+  },
+  {
+   "id": "tu1",
+   "by": "turtle",
+   "say": "Hmm. Let me see.",
+   "pause": 0.9
+  },
+  {
+   "id": "look",
+   "hold": 1.6,
+   "pause": 0
+  },
+  {
+   "id": "tu2",
+   "by": "turtle",
+   "say": "My eggs are small, and white, and round.",
+   "pause": 0.3
+  },
+  {
+   "id": "tu3",
+   "by": "turtle",
+   "say": "I keep them warm, under the sand.",
+   "pause": 0.8
+  },
+  {
+   "id": "a1",
+   "by": "narrator",
+   "say": "Small!",
+   "pause": 1.0,
+   "speed": 0.92
+  },
+  {
+   "id": "a2",
+   "by": "narrator",
+   "say": "White!",
+   "pause": 0.6,
+   "speed": 0.92
+  },
+  {
+   "id": "a3",
+   "by": "narrator",
+   "say": "And round!",
+   "pause": 0.6,
+   "speed": 0.92
+  },
+  {
+   "id": "a4",
+   "by": "narrator",
+   "say": "Just like little ping pong balls.",
+   "pause": 0.6,
+   "speed": 0.92
+  },
+  {
+   "id": "w3",
+   "by": "wibbo",
+   "say": "But this egg is big!",
+   "pause": 0.9
+  },
+  {
+   "id": "d1",
+   "by": "duck",
+   "say": "And it has blue spots!",
+   "pause": 0.6
+  },
+  {
+   "id": "n3",
+   "by": "narrator",
+   "say": "So, is it Turtle's egg?",
+   "pause": 0.9,
+   "speed": 0.92
+  },
+  {
+   "id": "think",
+   "hold": 2.4,
+   "pause": 0
+  },
+  {
+   "id": "n4",
+   "by": "narrator",
+   "say": "No! It is not Turtle's egg.",
+   "pause": 0.2,
+   "speed": 0.92
+  },
+  {
+   "id": "tu4",
+   "by": "turtle",
+   "say": "Good luck, little friends!",
+   "pause": 0.9
+  },
+  {
+   "id": "w4",
+   "by": "wibbo",
+   "say": "Thank you, Turtle!",
+   "pause": 0.5
+  },
+  {
+   "id": "out",
+   "hold": 1.6,
+   "pause": 0
+  }
+ ],
+ "music": [
+  [
+   0,
+   "walk"
+  ],
+  [
+   "w2",
+   "wonder"
+  ],
+  [
+   "n4",
+   "walk"
+  ]
+ ],
+ "caps": [
+  {
+   "at": [
+    "a1",
+    0.05
+   ],
+   "text": "small",
+   "x": 390,
+   "y": 250,
+   "size": 145,
+   "until": "a4+"
+  },
+  {
+   "at": [
+    "a2",
+    0.05
+   ],
+   "text": "white",
+   "x": 960,
+   "y": 250,
+   "size": 145,
+   "until": "a4+"
+  },
+  {
+   "at": [
+    "a3",
+    0.3
+   ],
+   "text": "round",
+   "x": 1530,
+   "y": 250,
+   "size": 145,
+   "until": "a4+"
+  },
+  {
+   "at": [
+    "think",
+    0.1
+   ],
+   "text": "?",
+   "x": 960,
+   "y": 210,
+   "size": 230,
+   "until": "n4"
+  },
+  {
+   "at": [
+    "n4",
+    0.05
+   ],
+   "text": "No!",
+   "x": 1560,
+   "y": 250,
+   "size": 210,
+   "until": "tu4"
+  }
+ ],
+ "tail": 0
+}
