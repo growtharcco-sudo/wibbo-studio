@@ -1,0 +1,15 @@
+{
+ "id": "310_odd_one", "series": "Find the odd one", "page": "odd.html",
+ "rounds": [[0, 4.9], [7.5, 12.0], [14.9, 19.3]],
+ "beats": [
+  {"id": "q1", "by": "narrator", "say": "Who is not a duck?", "cap": "Who is NOT|a DUCK?", "at": 0.1},
+  {"id": "a1", "by": "narrator", "say": "There he is!", "cap": "There he is!", "at": 5.0},
+  {"id": "qk", "by": "wibbo", "say": "Quack?", "cap": "QUACK?", "at": 6.1},
+  {"id": "q2", "by": "narrator", "say": "Who is sleeping?", "cap": "Who is|SLEEPING?", "at": 7.7},
+  {"id": "a2", "by": "narrator", "say": "Wake up!", "cap": "WAKE UP!", "at": 12.2},
+  {"id": "q3", "by": "narrator", "say": "Now find Wibbo!", "cap": "Now find|WIBBO!", "at": 15.0},
+  {"id": "no", "by": "narrator", "say": "No, Wibbo!", "at": 19.5},
+  {"id": "ask", "by": "narrator", "say": "How many did you find?", "cap": "How many did|YOU find?", "at": 22.0}
+ ],
+ "end_at": 26.0
+}
