@@ -11,7 +11,7 @@ def serve():
 
 def page(p, ep, tm, port):
     b = p.chromium.launch(args=["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"])
-    pg = b.new_page(viewport={"width": 1080, "height": 1920}); errs = []
+    pg = b.new_page(viewport=dict(zip(("width", "height"), ep.get("size", [1080, 1920])))); errs = []
     pg.on("pageerror", lambda e: errs.append(str(e))); pg.on("console", lambda m: errs.append(m.text) if m.type == "error" else None)
     pg.goto(f"http://127.0.0.1:{port}/{ep.get('page','index.html')}"); pg.wait_for_function("window.loaded===true", timeout=60000)
     pg.evaluate("([e,t])=>setData(e,t)", [ep, tm]); pg.set_default_timeout(120000); pg.evaluate("render(0)")
@@ -39,10 +39,10 @@ if __name__ == "__main__":
             b, pg = page(p, ep, tm, serve())
             for t in x.at: pg.evaluate(f"render({t})"); ims.append(Image.open(io.BytesIO(pg.screenshot(type="png"))).convert("RGB"))
             b.close()
-        h = x.w * 16 // 9; c = min(x.cols, len(ims)); s = Image.new("RGB", (c * x.w, math.ceil(len(ims) / c) * h))
+        sw, sh = ep.get('size', [1080, 1920]); h = x.w * sh // sw; c = min(x.cols, len(ims)); s = Image.new("RGB", (c * x.w, math.ceil(len(ims) / c) * h))
         for i, im in enumerate(ims): s.paste(im.resize((x.w, h), Image.LANCZOS), (i % c * x.w, i // c * h))
         s.save(f"{W}/{x.out}"); print("ok", round((time.time() - t0) / len(ims), 2), "s each"); sys.exit()
-    n = round(tm["total"] * FPS); k = 4; cut = [round(n * i / k) for i in range(k + 1)]; os.makedirs(W + "/scenes", exist_ok=True); fs = [f"{W}/scenes/p{i}.mp4" for i in range(k)]
+    n = round(tm["total"] * FPS); k = max(4, 2 * math.ceil(n / 600)); cut = [round(n * i / k) for i in range(k + 1)]; os.makedirs(W + "/scenes", exist_ok=True); fs = [f"{W}/scenes/p{i}.mp4" for i in range(k)]
     todo = [i for i in range(k) if not os.path.exists(fs[i])]
     for j in range(0, len(todo), 2):
         ps = [Process(target=part, args=(ep, tm, cut[i], cut[i + 1], fs[i])) for i in todo[j:j + 2]]; [q.start() for q in ps]; [q.join() for q in ps]

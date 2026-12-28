@@ -8,9 +8,9 @@ export const {sin,cos,PI,abs,exp,max,min,floor,round,sqrt}=Math;
 export const cl=(x,a=0,b=1)=>max(a,min(b,x)), seg=(t,a,b)=>cl((t-a)/(b-a)), ease=x=>{x=cl(x);return x*x*(3-2*x)}, eo=x=>1-Math.pow(1-cl(x),3), ei=x=>Math.pow(cl(x),3), lerp=(a,b,u)=>a+(b-a)*u;
 export const spring=(u,f=20,d=6)=>u<=0?0:1-exp(-d*u)*cos(f*u), ring=(u,f=22,d=6)=>u<0?0:exp(-d*u)*sin(f*u), rnd=i=>{const x=sin(i*127.1+311.7)*43758.5453; return x-floor(x);};
 export function stage(){
-  const R=new THREE.WebGLRenderer({canvas:document.getElementById('c'),antialias:true,preserveDrawingBuffer:true}); R.setPixelRatio(1); R.setSize(1080,1920,false);
+  const CV=document.getElementById('c'),VW=CV.width,VH=CV.height; const R=new THREE.WebGLRenderer({canvas:CV,antialias:true,preserveDrawingBuffer:true}); R.setPixelRatio(1); R.setSize(VW,VH,false);
   R.shadowMap.enabled=true; R.shadowMap.type=THREE.PCFSoftShadowMap; R.toneMapping=THREE.NeutralToneMapping; R.toneMappingExposure=.95;
-  const scene=new THREE.Scene(), cam=new THREE.PerspectiveCamera(32,1080/1920,.1,100);
+  const scene=new THREE.Scene(), cam=new THREE.PerspectiveCamera(32,VW/VH,.1,100);
   scene.environment=new THREE.PMREMGenerator(R).fromScene(new RoomEnvironment(),.04).texture; scene.environmentIntensity=.5;
   const key=new THREE.DirectionalLight('#fff4e0',2.7); key.position.set(-4,9,7); key.castShadow=true; key.shadow.mapSize.set(2048,2048); Object.assign(key.shadow.camera,{left:-5,right:5,top:7,bottom:-5,near:1,far:26}); key.shadow.radius=7; key.shadow.bias=-.0006; key.shadow.normalBias=.03; scene.add(key);
   scene.add(new THREE.HemisphereLight('#ffffff','#ffd0a0',.5)); const rim=new THREE.DirectionalLight('#ffffff',2.2); rim.position.set(5,4,-6); scene.add(rim); const rim2=new THREE.DirectionalLight('#ffe0ff',1.4); rim2.position.set(-6,3,-5); scene.add(rim2);

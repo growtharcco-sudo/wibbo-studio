@@ -1,0 +1,23 @@
+{
+ "id": "L01_whose_egg_s1", "series": "Wibbo Stories", "page": "story_egg.html", "size": [1920, 1080],
+ "beats": [
+  {"id": "title", "by": "narrator", "say": "Whose egg is this?", "at": 0.7, "speed": 0.92},
+  {"id": "n1", "by": "narrator", "say": "One sunny morning, Wibbo went for a walk.", "at": 4.0, "speed": 0.92},
+  {"id": "w1", "by": "wibbo", "say": "Hello, flowers!", "at": 8.0},
+  {"id": "n2", "by": "narrator", "say": "And then, he saw something, under the big tree.", "at": 10.4, "speed": 0.92},
+  {"id": "w2", "by": "wibbo", "say": "Ooh! What is that?", "at": 14.4},
+  {"id": "n3", "by": "narrator", "say": "It was an egg.", "at": 17.0, "speed": 0.88},
+  {"id": "w3", "by": "wibbo", "say": "Hello, egg!", "at": 19.6},
+  {"id": "w4", "by": "wibbo", "say": "It moved!", "at": 22.6},
+  {"id": "n4", "by": "narrator", "say": "Somebody must have lost it.", "at": 25.0, "speed": 0.92},
+  {"id": "w5", "by": "wibbo", "say": "Poor egg. Are you cold?", "at": 27.9},
+  {"id": "n5", "by": "narrator", "say": "So Wibbo gave the egg his own warm scarf.", "at": 31.2, "speed": 0.92},
+  {"id": "w6", "by": "wibbo", "say": "Don't worry. I will find your family.", "at": 35.2},
+  {"id": "w7", "by": "wibbo", "say": "Duck! Is this your egg?", "at": 40.4},
+  {"id": "n6", "by": "narrator", "say": "Duck looked very, very carefully.", "at": 43.2, "speed": 0.92},
+  {"id": "n7", "by": "narrator", "say": "No! This egg was much too big for Duck.", "at": 47.2, "speed": 0.92},
+  {"id": "w8", "by": "wibbo", "say": "Then whose egg is this?", "at": 51.2},
+  {"id": "n8", "by": "narrator", "say": "Hmm. What do you think?", "at": 53.9, "speed": 0.9}
+ ],
+ "end_at": 58.0
+}
