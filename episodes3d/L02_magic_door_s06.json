@@ -1,0 +1,256 @@
+{
+ "id": "L02_magic_door_s06",
+ "series": "Wibbo Stories",
+ "page": "story3.html",
+ "scene": "snow",
+ "opt": {
+  "pal": {
+   "pink": [
+    "#ff5fa8",
+    "#ffc1de"
+   ],
+   "green": [
+    "#35c759",
+    "#c8f7a8"
+   ],
+   "blue": [
+    "#2f8cff",
+    "#d6f1ff"
+   ],
+   "white": [
+    "#ffffff",
+    "#e6e9f2"
+   ],
+   "gold": [
+    "#ffb01f",
+    "#fff0b0"
+   ],
+   "red": [
+    "#ff4a4a",
+    "#ffd0c0"
+   ]
+  }
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fade": [
+  "#d6f1ff",
+  "#d6f1ff"
+ ],
+ "cast": {
+  "duck": {
+   "voice": "af_bella",
+   "speed": 0.85,
+   "fx": "rubberband=pitch=1.35:formant=shifted:pitchq=quality"
+  },
+  "kitty": {
+   "voice": "af_sky",
+   "speed": 0.82,
+   "fx": "rubberband=pitch=0.92:formant=shifted:pitchq=quality"
+  },
+  "all": {
+   "voice": "af_sky",
+   "speed": 0.9,
+   "fx": "rubberband=pitch=1.24:formant=shifted:pitchq=quality"
+  },
+  "mama": {
+   "voice": "af_kore",
+   "speed": 0.82,
+   "fx": "rubberband=pitch=0.82:formant=shifted:pitchq=quality"
+  }
+ },
+ "beats": [
+  {
+   "id": "land",
+   "hold": 1.2,
+   "pause": 0
+  },
+  {
+   "id": "w1",
+   "by": "wibbo",
+   "say": "Snow! So much snow!",
+   "pause": 0.1
+  },
+  {
+   "id": "w2",
+   "by": "wibbo",
+   "say": "I will roll a little snowball.",
+   "pause": 0.45
+  },
+  {
+   "id": "n1",
+   "by": "narrator",
+   "say": "The snowball began to roll. And it began to grow!",
+   "pause": 0.7,
+   "speed": 0.95
+  },
+  {
+   "id": "n2",
+   "by": "narrator",
+   "say": "Bigger! And bigger! And bigger!",
+   "pause": 0.3,
+   "speed": 0.95
+  },
+  {
+   "id": "d1",
+   "by": "duck",
+   "say": "Wibbo! Behind you!",
+   "pause": 0.3
+  },
+  {
+   "id": "n3",
+   "by": "narrator",
+   "say": "Run, Wibbo, run!",
+   "pause": 0.6,
+   "speed": 0.95
+  },
+  {
+   "id": "n4",
+   "by": "narrator",
+   "say": "Here comes a log! Everybody shout, jump!",
+   "pause": 0.3,
+   "speed": 0.95
+  },
+  {
+   "id": "j1",
+   "by": "narrator",
+   "say": "Jump!",
+   "pause": 1.0,
+   "speed": 0.95
+  },
+  {
+   "id": "n5",
+   "by": "narrator",
+   "say": "Here comes another one!",
+   "pause": 0.7,
+   "speed": 0.95
+  },
+  {
+   "id": "j2",
+   "by": "narrator",
+   "say": "Jump!",
+   "pause": 0.9,
+   "speed": 0.95
+  },
+  {
+   "id": "n6",
+   "by": "narrator",
+   "say": "One more! Big jump!",
+   "pause": 0.7,
+   "speed": 0.95
+  },
+  {
+   "id": "j3",
+   "by": "narrator",
+   "say": "Jump!",
+   "pause": 0.9,
+   "speed": 0.95
+  },
+  {
+   "id": "crash",
+   "hold": 2.2,
+   "pause": 0
+  },
+  {
+   "id": "n7",
+   "by": "narrator",
+   "say": "Uh oh. Where is Wibbo?",
+   "pause": 0.1,
+   "speed": 0.95
+  },
+  {
+   "id": "think",
+   "hold": 1.8,
+   "pause": 0
+  },
+  {
+   "id": "w3",
+   "by": "wibbo",
+   "say": "Here I am!",
+   "pause": 0.1
+  },
+  {
+   "id": "n8",
+   "by": "narrator",
+   "say": "Silly Wibbo! You look like a snowman!",
+   "pause": 0.45,
+   "speed": 0.95
+  },
+  {
+   "id": "out",
+   "hold": 1.8,
+   "pause": 0
+  }
+ ],
+ "music": [
+  [
+   0,
+   "fun"
+  ],
+  [
+   "n1",
+   "tense"
+  ],
+  [
+   "n3",
+   "chase"
+  ],
+  [
+   "crash",
+   "none"
+  ],
+  [
+   "w3",
+   "fun"
+  ]
+ ],
+ "caps": [
+  {
+   "at": [
+    "j1",
+    0
+   ],
+   "text": "Jump!",
+   "x": 1480,
+   "y": 250,
+   "size": 210,
+   "until": "n5"
+  },
+  {
+   "at": [
+    "j2",
+    0
+   ],
+   "text": "Jump!",
+   "x": 1480,
+   "y": 250,
+   "size": 210,
+   "until": "n6"
+  },
+  {
+   "at": [
+    "j3",
+    0
+   ],
+   "text": "Jump!",
+   "x": 1480,
+   "y": 250,
+   "size": 230,
+   "until": "crash"
+  },
+  {
+   "at": [
+    "think",
+    0
+   ],
+   "text": "?",
+   "x": 420,
+   "y": 300,
+   "size": 300,
+   "until": "w3"
+  }
+ ],
+ "tail": 0
+}

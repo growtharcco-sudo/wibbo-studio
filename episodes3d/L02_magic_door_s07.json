@@ -1,0 +1,192 @@
+{
+ "id": "L02_magic_door_s07",
+ "series": "Wibbo Stories",
+ "page": "story3.html",
+ "scene": "door",
+ "opt": {
+  "n": 4,
+  "col": "white",
+  "prev": "blue",
+  "pal": {
+   "pink": [
+    "#ff5fa8",
+    "#ffc1de"
+   ],
+   "green": [
+    "#35c759",
+    "#c8f7a8"
+   ],
+   "blue": [
+    "#2f8cff",
+    "#d6f1ff"
+   ],
+   "white": [
+    "#ffffff",
+    "#e6e9f2"
+   ],
+   "gold": [
+    "#ffb01f",
+    "#fff0b0"
+   ],
+   "red": [
+    "#ff4a4a",
+    "#ffd0c0"
+   ]
+  }
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fade": [
+  "#d6f1ff",
+  "#e6e9f2"
+ ],
+ "cast": {
+  "duck": {
+   "voice": "af_bella",
+   "speed": 0.85,
+   "fx": "rubberband=pitch=1.35:formant=shifted:pitchq=quality"
+  },
+  "kitty": {
+   "voice": "af_sky",
+   "speed": 0.82,
+   "fx": "rubberband=pitch=0.92:formant=shifted:pitchq=quality"
+  },
+  "all": {
+   "voice": "af_sky",
+   "speed": 0.9,
+   "fx": "rubberband=pitch=1.24:formant=shifted:pitchq=quality"
+  },
+  "mama": {
+   "voice": "af_kore",
+   "speed": 0.82,
+   "fx": "rubberband=pitch=0.82:formant=shifted:pitchq=quality"
+  }
+ },
+ "beats": [
+  {
+   "id": "pop",
+   "hold": 1.2,
+   "pause": 0
+  },
+  {
+   "id": "w1",
+   "by": "wibbo",
+   "say": "Brrr! That was fun!",
+   "pause": 0.1
+  },
+  {
+   "id": "n1",
+   "by": "narrator",
+   "say": "The door is changing!",
+   "pause": 0.4,
+   "speed": 0.95
+  },
+  {
+   "id": "spin",
+   "hold": 1.5,
+   "pause": 0
+  },
+  {
+   "id": "n2",
+   "by": "narrator",
+   "say": "It has no colour at all. It is only white!",
+   "pause": 0.1,
+   "speed": 0.95
+  },
+  {
+   "id": "w2",
+   "by": "wibbo",
+   "say": "Where did the colours go?",
+   "pause": 0.45
+  },
+  {
+   "id": "n3",
+   "by": "narrator",
+   "say": "Let's find out!",
+   "pause": 0.45,
+   "speed": 0.95
+  },
+  {
+   "id": "k1",
+   "by": "narrator",
+   "say": "Knock!",
+   "pause": 0.6,
+   "speed": 0.95
+  },
+  {
+   "id": "k2",
+   "by": "narrator",
+   "say": "Knock!",
+   "pause": 0.35,
+   "speed": 0.95
+  },
+  {
+   "id": "k3",
+   "by": "narrator",
+   "say": "Knock!",
+   "pause": 0.35,
+   "speed": 0.95
+  },
+  {
+   "id": "open",
+   "hold": 3.2,
+   "pause": 0
+  }
+ ],
+ "music": [
+  [
+   0,
+   "fun"
+  ],
+  [
+   "n2",
+   "wonder"
+  ],
+  [
+   "k1",
+   "none"
+  ],
+  [
+   "open",
+   "whoosh"
+  ]
+ ],
+ "caps": [
+  {
+   "at": [
+    "k1",
+    0
+   ],
+   "text": "Knock!",
+   "x": 330,
+   "y": 130,
+   "size": 105,
+   "until": "open"
+  },
+  {
+   "at": [
+    "k2",
+    0
+   ],
+   "text": "Knock!",
+   "x": 330,
+   "y": 265,
+   "size": 105,
+   "until": "open"
+  },
+  {
+   "at": [
+    "k3",
+    0
+   ],
+   "text": "Knock!",
+   "x": 330,
+   "y": 400,
+   "size": 105,
+   "until": "open"
+  }
+ ],
+ "tail": 0
+}

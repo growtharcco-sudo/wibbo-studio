@@ -1,0 +1,315 @@
+{
+ "id": "L02_magic_door_s08",
+ "series": "Wibbo Stories",
+ "page": "story3.html",
+ "scene": "colour",
+ "opt": {
+  "pal": {
+   "pink": [
+    "#ff5fa8",
+    "#ffc1de"
+   ],
+   "green": [
+    "#35c759",
+    "#c8f7a8"
+   ],
+   "blue": [
+    "#2f8cff",
+    "#d6f1ff"
+   ],
+   "white": [
+    "#ffffff",
+    "#e6e9f2"
+   ],
+   "gold": [
+    "#ffb01f",
+    "#fff0b0"
+   ],
+   "red": [
+    "#ff4a4a",
+    "#ffd0c0"
+   ]
+  }
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fade": [
+  "#e6e9f2",
+  "#e6e9f2"
+ ],
+ "cast": {
+  "duck": {
+   "voice": "af_bella",
+   "speed": 0.85,
+   "fx": "rubberband=pitch=1.35:formant=shifted:pitchq=quality"
+  },
+  "kitty": {
+   "voice": "af_sky",
+   "speed": 0.82,
+   "fx": "rubberband=pitch=0.92:formant=shifted:pitchq=quality"
+  },
+  "all": {
+   "voice": "af_sky",
+   "speed": 0.9,
+   "fx": "rubberband=pitch=1.24:formant=shifted:pitchq=quality"
+  },
+  "mama": {
+   "voice": "af_kore",
+   "speed": 0.82,
+   "fx": "rubberband=pitch=0.82:formant=shifted:pitchq=quality"
+  }
+ },
+ "beats": [
+  {
+   "id": "land",
+   "hold": 1.2,
+   "pause": 0
+  },
+  {
+   "id": "n1",
+   "by": "narrator",
+   "say": "Oh no! This land has lost all its colours!",
+   "pause": 0.1,
+   "speed": 0.95
+  },
+  {
+   "id": "w1",
+   "by": "wibbo",
+   "say": "I can help!",
+   "pause": 0.45
+  },
+  {
+   "id": "n2",
+   "by": "narrator",
+   "say": "Wibbo jumped into a puddle.",
+   "pause": 0.5,
+   "speed": 0.95
+  },
+  {
+   "id": "s1",
+   "hold": 0.9,
+   "pause": 0
+  },
+  {
+   "id": "q1",
+   "by": "narrator",
+   "say": "What colour is he now?",
+   "pause": 0.1,
+   "speed": 0.95
+  },
+  {
+   "id": "t1",
+   "hold": 1.8,
+   "pause": 0
+  },
+  {
+   "id": "y1",
+   "by": "narrator",
+   "say": "Red!",
+   "pause": 0.1,
+   "speed": 0.95
+  },
+  {
+   "id": "n3",
+   "by": "narrator",
+   "say": "Next puddle!",
+   "pause": 0.5,
+   "speed": 0.95
+  },
+  {
+   "id": "s2",
+   "hold": 0.9,
+   "pause": 0
+  },
+  {
+   "id": "q2",
+   "by": "narrator",
+   "say": "What colour is he now?",
+   "pause": 0.1,
+   "speed": 0.95
+  },
+  {
+   "id": "t2",
+   "hold": 1.8,
+   "pause": 0
+  },
+  {
+   "id": "y2",
+   "by": "narrator",
+   "say": "Yellow!",
+   "pause": 0.1,
+   "speed": 0.95
+  },
+  {
+   "id": "n4",
+   "by": "narrator",
+   "say": "One more!",
+   "pause": 0.5,
+   "speed": 0.95
+  },
+  {
+   "id": "s3",
+   "hold": 0.9,
+   "pause": 0
+  },
+  {
+   "id": "q3",
+   "by": "narrator",
+   "say": "What colour is he now?",
+   "pause": 0.1,
+   "speed": 0.95
+  },
+  {
+   "id": "t3",
+   "hold": 1.8,
+   "pause": 0
+  },
+  {
+   "id": "y3",
+   "by": "narrator",
+   "say": "Blue!",
+   "pause": 0.1,
+   "speed": 0.95
+  },
+  {
+   "id": "n5",
+   "by": "narrator",
+   "say": "Now, all the colours together!",
+   "pause": 0.7,
+   "speed": 0.95
+  },
+  {
+   "id": "z3",
+   "by": "narrator",
+   "say": "Three!",
+   "pause": 0.4,
+   "speed": 0.95
+  },
+  {
+   "id": "z2",
+   "by": "narrator",
+   "say": "Two!",
+   "pause": 0.45,
+   "speed": 0.95
+  },
+  {
+   "id": "z1",
+   "by": "narrator",
+   "say": "One!",
+   "pause": 0.45,
+   "speed": 0.95
+  },
+  {
+   "id": "boom",
+   "hold": 2.8,
+   "pause": 0
+  },
+  {
+   "id": "w2",
+   "by": "wibbo",
+   "say": "I am a rainbow!",
+   "pause": 0.1
+  },
+  {
+   "id": "n6",
+   "by": "narrator",
+   "say": "You brought all the colours back!",
+   "pause": 0.45,
+   "speed": 0.95
+  },
+  {
+   "id": "out",
+   "hold": 1.8,
+   "pause": 0
+  }
+ ],
+ "music": [
+  [
+   0,
+   "wonder"
+  ],
+  [
+   "w1",
+   "fun"
+  ],
+  [
+   "z3",
+   "tense"
+  ],
+  [
+   "boom",
+   "party"
+  ]
+ ],
+ "caps": [
+  {
+   "at": [
+    "y1",
+    0
+   ],
+   "text": "Red!",
+   "x": 430,
+   "y": 260,
+   "size": 220,
+   "until": "n3"
+  },
+  {
+   "at": [
+    "y2",
+    0
+   ],
+   "text": "Yellow!",
+   "x": 480,
+   "y": 260,
+   "size": 200,
+   "until": "n4"
+  },
+  {
+   "at": [
+    "y3",
+    0
+   ],
+   "text": "Blue!",
+   "x": 430,
+   "y": 260,
+   "size": 220,
+   "until": "n5"
+  },
+  {
+   "at": [
+    "z3",
+    0
+   ],
+   "text": "3",
+   "x": 960,
+   "y": 240,
+   "size": 280,
+   "until": "z2"
+  },
+  {
+   "at": [
+    "z2",
+    0
+   ],
+   "text": "2",
+   "x": 960,
+   "y": 240,
+   "size": 280,
+   "until": "z1"
+  },
+  {
+   "at": [
+    "z1",
+    0
+   ],
+   "text": "1",
+   "x": 960,
+   "y": 240,
+   "size": 280,
+   "until": "boom"
+  }
+ ],
+ "tail": 0
+}

@@ -1,0 +1,288 @@
+{
+ "id": "L02_magic_door_s10",
+ "series": "Wibbo Stories",
+ "page": "story3.html",
+ "scene": "party",
+ "opt": {
+  "skin": "rainbow",
+  "pal": {
+   "pink": [
+    "#ff5fa8",
+    "#ffc1de"
+   ],
+   "green": [
+    "#35c759",
+    "#c8f7a8"
+   ],
+   "blue": [
+    "#2f8cff",
+    "#d6f1ff"
+   ],
+   "white": [
+    "#ffffff",
+    "#e6e9f2"
+   ],
+   "gold": [
+    "#ffb01f",
+    "#fff0b0"
+   ],
+   "red": [
+    "#ff4a4a",
+    "#ffd0c0"
+   ]
+  }
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fade": [
+  "#fff0b0",
+  "#fff6e2"
+ ],
+ "cast": {
+  "duck": {
+   "voice": "af_bella",
+   "speed": 0.85,
+   "fx": "rubberband=pitch=1.35:formant=shifted:pitchq=quality"
+  },
+  "kitty": {
+   "voice": "af_sky",
+   "speed": 0.82,
+   "fx": "rubberband=pitch=0.92:formant=shifted:pitchq=quality"
+  },
+  "all": {
+   "voice": "af_sky",
+   "speed": 0.9,
+   "fx": "rubberband=pitch=1.24:formant=shifted:pitchq=quality"
+  },
+  "mama": {
+   "voice": "af_kore",
+   "speed": 0.82,
+   "fx": "rubberband=pitch=0.82:formant=shifted:pitchq=quality"
+  }
+ },
+ "beats": [
+  {
+   "id": "land",
+   "hold": 1.0,
+   "pause": 0
+  },
+  {
+   "id": "s1",
+   "by": "all",
+   "say": "Surprise!",
+   "pause": 0.1
+  },
+  {
+   "id": "n1",
+   "by": "narrator",
+   "say": "It's a party! And all our friends are here!",
+   "pause": 0.7,
+   "speed": 0.95
+  },
+  {
+   "id": "n2",
+   "by": "narrator",
+   "say": "Let's dance! But when the music stops, freeze!",
+   "pause": 0.45,
+   "speed": 0.95
+  },
+  {
+   "id": "g1",
+   "hold": 5.0,
+   "pause": 0
+  },
+  {
+   "id": "f1",
+   "by": "narrator",
+   "say": "Freeze!",
+   "pause": 0,
+   "speed": 0.95
+  },
+  {
+   "id": "z1",
+   "hold": 2.0,
+   "pause": 0
+  },
+  {
+   "id": "n3",
+   "by": "narrator",
+   "say": "Great freezing! Dance again!",
+   "pause": 0,
+   "speed": 0.95
+  },
+  {
+   "id": "g2",
+   "hold": 5.0,
+   "pause": 0
+  },
+  {
+   "id": "f2",
+   "by": "narrator",
+   "say": "Freeze!",
+   "pause": 0,
+   "speed": 0.95
+  },
+  {
+   "id": "z2",
+   "hold": 2.0,
+   "pause": 0
+  },
+  {
+   "id": "n4",
+   "by": "narrator",
+   "say": "Now, dance like a silly Wibbo!",
+   "pause": 0,
+   "speed": 0.95
+  },
+  {
+   "id": "g3",
+   "hold": 5.0,
+   "pause": 0
+  },
+  {
+   "id": "f3",
+   "by": "narrator",
+   "say": "Freeze!",
+   "pause": 0,
+   "speed": 0.95
+  },
+  {
+   "id": "z3",
+   "hold": 2.4,
+   "pause": 0
+  },
+  {
+   "id": "d1",
+   "by": "duck",
+   "say": "No, Wibbo!",
+   "pause": 0
+  },
+  {
+   "id": "w1",
+   "by": "wibbo",
+   "say": "Oops! I wobbled!",
+   "pause": 0.5
+  },
+  {
+   "id": "n5",
+   "by": "narrator",
+   "say": "Thank you for opening all the doors with us!",
+   "pause": 0.7,
+   "speed": 0.95
+  },
+  {
+   "id": "n6",
+   "by": "narrator",
+   "say": "Which world did you like best?",
+   "pause": 0.45,
+   "speed": 0.95
+  },
+  {
+   "id": "best",
+   "hold": 2.0,
+   "pause": 0
+  },
+  {
+   "id": "n7",
+   "by": "narrator",
+   "say": "Silly Wibbo. Smart kids!",
+   "pause": 0.1,
+   "speed": 0.95
+  },
+  {
+   "id": "n8",
+   "by": "narrator",
+   "say": "Bye bye!",
+   "pause": 0.6,
+   "speed": 0.95
+  },
+  {
+   "id": "out",
+   "hold": 5.0,
+   "pause": 0
+  }
+ ],
+ "music": [
+  [
+   0,
+   "none"
+  ],
+  [
+   "s1",
+   "party"
+  ],
+  [
+   "f1",
+   "none"
+  ],
+  [
+   "n3",
+   "party"
+  ],
+  [
+   "f2",
+   "none"
+  ],
+  [
+   "n4",
+   "party"
+  ],
+  [
+   "f3",
+   "none"
+  ],
+  [
+   "n5",
+   "party"
+  ]
+ ],
+ "caps": [
+  {
+   "at": [
+    "f1",
+    0
+   ],
+   "text": "Freeze!",
+   "x": 960,
+   "y": 200,
+   "size": 200,
+   "until": "n3"
+  },
+  {
+   "at": [
+    "f2",
+    0
+   ],
+   "text": "Freeze!",
+   "x": 960,
+   "y": 200,
+   "size": 200,
+   "until": "n4"
+  },
+  {
+   "at": [
+    "f3",
+    0
+   ],
+   "text": "Freeze!",
+   "x": 960,
+   "y": 200,
+   "size": 200,
+   "until": "d1"
+  },
+  {
+   "at": [
+    "n8",
+    0.5
+   ],
+   "text": "The End",
+   "x": 960,
+   "y": 200,
+   "size": 200,
+   "until": "out+3.9"
+  }
+ ],
+ "tail": 0
+}

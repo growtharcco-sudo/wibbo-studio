@@ -1,0 +1,202 @@
+{
+ "id": "L02_magic_door_s04",
+ "series": "Wibbo Stories",
+ "page": "story3.html",
+ "scene": "giant",
+ "opt": {
+  "pal": {
+   "pink": [
+    "#ff5fa8",
+    "#ffc1de"
+   ],
+   "green": [
+    "#35c759",
+    "#c8f7a8"
+   ],
+   "blue": [
+    "#2f8cff",
+    "#d6f1ff"
+   ],
+   "white": [
+    "#ffffff",
+    "#e6e9f2"
+   ],
+   "gold": [
+    "#ffb01f",
+    "#fff0b0"
+   ],
+   "red": [
+    "#ff4a4a",
+    "#ffd0c0"
+   ]
+  }
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fade": [
+  "#c8f7a8",
+  "#c8f7a8"
+ ],
+ "cast": {
+  "duck": {
+   "voice": "af_bella",
+   "speed": 0.85,
+   "fx": "rubberband=pitch=1.35:formant=shifted:pitchq=quality"
+  },
+  "kitty": {
+   "voice": "af_sky",
+   "speed": 0.82,
+   "fx": "rubberband=pitch=0.92:formant=shifted:pitchq=quality"
+  },
+  "all": {
+   "voice": "af_sky",
+   "speed": 0.9,
+   "fx": "rubberband=pitch=1.24:formant=shifted:pitchq=quality"
+  },
+  "mama": {
+   "voice": "af_kore",
+   "speed": 0.82,
+   "fx": "rubberband=pitch=0.82:formant=shifted:pitchq=quality"
+  }
+ },
+ "beats": [
+  {
+   "id": "land",
+   "hold": 1.2,
+   "pause": 0
+  },
+  {
+   "id": "w1",
+   "by": "wibbo",
+   "say": "Wow! Everything is so big!",
+   "pause": 0.1
+  },
+  {
+   "id": "n1",
+   "by": "narrator",
+   "say": "Or maybe, Wibbo is very, very small!",
+   "pause": 0.45,
+   "speed": 0.95
+  },
+  {
+   "id": "n3",
+   "by": "narrator",
+   "say": "Wait. Somebody is hiding behind the bush.",
+   "pause": 0.7,
+   "speed": 0.95
+  },
+  {
+   "id": "n4",
+   "by": "narrator",
+   "say": "It has two pointy ears.",
+   "pause": 0.5,
+   "speed": 0.95
+  },
+  {
+   "id": "n5",
+   "by": "narrator",
+   "say": "And a long, orange tail.",
+   "pause": 0.4,
+   "speed": 0.95
+  },
+  {
+   "id": "n6",
+   "by": "narrator",
+   "say": "Who is it?",
+   "pause": 0.5,
+   "speed": 0.95
+  },
+  {
+   "id": "think",
+   "hold": 2.2,
+   "pause": 0
+  },
+  {
+   "id": "n7",
+   "by": "narrator",
+   "say": "It's a giant kitty!",
+   "pause": 0.1,
+   "speed": 0.95
+  },
+  {
+   "id": "k1",
+   "by": "kitty",
+   "say": "Hello, tiny friends!",
+   "pause": 0.6
+  },
+  {
+   "id": "w2",
+   "by": "wibbo",
+   "say": "Hello, big kitty!",
+   "pause": 0.45
+  },
+  {
+   "id": "k2",
+   "by": "kitty",
+   "say": "Oh no. My nose is tickly!",
+   "pause": 0.6
+  },
+  {
+   "id": "k3",
+   "by": "kitty",
+   "say": "Ah! Ah! Ah!",
+   "pause": 0.5
+  },
+  {
+   "id": "choo",
+   "by": "kitty",
+   "say": "Choo!",
+   "pause": 0.05
+  },
+  {
+   "id": "fly",
+   "hold": 2.5,
+   "pause": 0
+  }
+ ],
+ "music": [
+  [
+   0,
+   "wonder"
+  ],
+  [
+   "n3",
+   "tense"
+  ],
+  [
+   "n7",
+   "party"
+  ],
+  [
+   "k3",
+   "none"
+  ]
+ ],
+ "caps": [
+  {
+   "at": [
+    "think",
+    0
+   ],
+   "text": "?",
+   "x": 420,
+   "y": 300,
+   "size": 300,
+   "until": "n7"
+  },
+  {
+   "at": [
+    "choo",
+    0
+   ],
+   "text": "Achoo!",
+   "x": 520,
+   "y": 230,
+   "size": 220,
+   "until": "fly+1.7"
+  }
+ ],
+ "tail": 0
+}

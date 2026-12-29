@@ -1,0 +1,174 @@
+{
+ "id": "L02_magic_door_s09",
+ "series": "Wibbo Stories",
+ "page": "story3.html",
+ "scene": "door",
+ "opt": {
+  "n": 5,
+  "col": "gold",
+  "prev": "white",
+  "skin": "rainbow",
+  "pal": {
+   "pink": [
+    "#ff5fa8",
+    "#ffc1de"
+   ],
+   "green": [
+    "#35c759",
+    "#c8f7a8"
+   ],
+   "blue": [
+    "#2f8cff",
+    "#d6f1ff"
+   ],
+   "white": [
+    "#ffffff",
+    "#e6e9f2"
+   ],
+   "gold": [
+    "#ffb01f",
+    "#fff0b0"
+   ],
+   "red": [
+    "#ff4a4a",
+    "#ffd0c0"
+   ]
+  }
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fade": [
+  "#e6e9f2",
+  "#fff0b0"
+ ],
+ "cast": {
+  "duck": {
+   "voice": "af_bella",
+   "speed": 0.85,
+   "fx": "rubberband=pitch=1.35:formant=shifted:pitchq=quality"
+  },
+  "kitty": {
+   "voice": "af_sky",
+   "speed": 0.82,
+   "fx": "rubberband=pitch=0.92:formant=shifted:pitchq=quality"
+  },
+  "all": {
+   "voice": "af_sky",
+   "speed": 0.9,
+   "fx": "rubberband=pitch=1.24:formant=shifted:pitchq=quality"
+  },
+  "mama": {
+   "voice": "af_kore",
+   "speed": 0.82,
+   "fx": "rubberband=pitch=0.82:formant=shifted:pitchq=quality"
+  }
+ },
+ "beats": [
+  {
+   "id": "pop",
+   "hold": 1.2,
+   "pause": 0
+  },
+  {
+   "id": "n1",
+   "by": "narrator",
+   "say": "And then, the big door was gone!",
+   "pause": 0.1,
+   "speed": 0.95
+  },
+  {
+   "id": "w1",
+   "by": "wibbo",
+   "say": "Where is it?",
+   "pause": 0.5
+  },
+  {
+   "id": "n2",
+   "by": "narrator",
+   "say": "Look down! There is a teeny, tiny door!",
+   "pause": 0.5,
+   "speed": 0.95
+  },
+  {
+   "id": "k1",
+   "by": "narrator",
+   "say": "Knock!",
+   "pause": 0.6,
+   "speed": 0.95
+  },
+  {
+   "id": "k2",
+   "by": "narrator",
+   "say": "Knock!",
+   "pause": 0.35,
+   "speed": 0.95
+  },
+  {
+   "id": "k3",
+   "by": "narrator",
+   "say": "Knock!",
+   "pause": 0.35,
+   "speed": 0.95
+  },
+  {
+   "id": "clue",
+   "hold": 1.4,
+   "pause": 0
+  },
+  {
+   "id": "n3",
+   "by": "narrator",
+   "say": "Shh! Somebody is giggling!",
+   "pause": 0.1,
+   "speed": 0.95
+  },
+  {
+   "id": "think",
+   "hold": 1.8,
+   "pause": 0
+  },
+  {
+   "id": "open",
+   "hold": 3.4,
+   "pause": 0
+  }
+ ],
+ "music": [
+  [
+   0,
+   "fun"
+  ],
+  [
+   "n1",
+   "wonder"
+  ],
+  [
+   "k1",
+   "none"
+  ],
+  [
+   "clue",
+   "tense"
+  ],
+  [
+   "open",
+   "whoosh"
+  ]
+ ],
+ "caps": [
+  {
+   "at": [
+    "think",
+    0
+   ],
+   "text": "?",
+   "x": 420,
+   "y": 330,
+   "size": 300,
+   "until": "open"
+  }
+ ],
+ "tail": 0
+}

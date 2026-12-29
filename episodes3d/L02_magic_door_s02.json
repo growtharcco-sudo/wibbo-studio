@@ -1,0 +1,261 @@
+{
+ "id": "L02_magic_door_s02",
+ "series": "Wibbo Stories",
+ "page": "story3.html",
+ "scene": "jelly",
+ "opt": {
+  "pal": {
+   "pink": [
+    "#ff5fa8",
+    "#ffc1de"
+   ],
+   "green": [
+    "#35c759",
+    "#c8f7a8"
+   ],
+   "blue": [
+    "#2f8cff",
+    "#d6f1ff"
+   ],
+   "white": [
+    "#ffffff",
+    "#e6e9f2"
+   ],
+   "gold": [
+    "#ffb01f",
+    "#fff0b0"
+   ],
+   "red": [
+    "#ff4a4a",
+    "#ffd0c0"
+   ]
+  }
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fade": [
+  "#ffc1de",
+  "#ffc1de"
+ ],
+ "cast": {
+  "duck": {
+   "voice": "af_bella",
+   "speed": 0.85,
+   "fx": "rubberband=pitch=1.35:formant=shifted:pitchq=quality"
+  },
+  "kitty": {
+   "voice": "af_sky",
+   "speed": 0.82,
+   "fx": "rubberband=pitch=0.92:formant=shifted:pitchq=quality"
+  },
+  "all": {
+   "voice": "af_sky",
+   "speed": 0.9,
+   "fx": "rubberband=pitch=1.24:formant=shifted:pitchq=quality"
+  },
+  "mama": {
+   "voice": "af_kore",
+   "speed": 0.82,
+   "fx": "rubberband=pitch=0.82:formant=shifted:pitchq=quality"
+  }
+ },
+ "beats": [
+  {
+   "id": "land",
+   "hold": 1.3,
+   "pause": 0
+  },
+  {
+   "id": "w1",
+   "by": "wibbo",
+   "say": "Whoa! It is wobbly!",
+   "pause": 0.1
+  },
+  {
+   "id": "n1",
+   "by": "narrator",
+   "say": "It's Jelly Land! Everything here is made of jelly!",
+   "pause": 0.45,
+   "speed": 0.95
+  },
+  {
+   "id": "n2",
+   "by": "narrator",
+   "say": "Jump with Wibbo! Let's count!",
+   "pause": 0.5,
+   "speed": 0.95
+  },
+  {
+   "id": "c1",
+   "by": "narrator",
+   "say": "One!",
+   "pause": 0.95,
+   "speed": 0.95
+  },
+  {
+   "id": "c2",
+   "by": "narrator",
+   "say": "Two!",
+   "pause": 0.95,
+   "speed": 0.95
+  },
+  {
+   "id": "c3",
+   "by": "narrator",
+   "say": "Three!",
+   "pause": 0.95,
+   "speed": 0.95
+  },
+  {
+   "id": "c4",
+   "by": "narrator",
+   "say": "Four!",
+   "pause": 0.95,
+   "speed": 0.95
+  },
+  {
+   "id": "c5",
+   "by": "narrator",
+   "say": "Five!",
+   "pause": 0.95,
+   "speed": 0.95
+  },
+  {
+   "id": "n3",
+   "by": "narrator",
+   "say": "Now it's Duck's turn!",
+   "pause": 1.1,
+   "speed": 0.95
+  },
+  {
+   "id": "launch",
+   "hold": 1.7,
+   "pause": 0
+  },
+  {
+   "id": "w2",
+   "by": "wibbo",
+   "say": "Duck? Where did you go?",
+   "pause": 0.1
+  },
+  {
+   "id": "think",
+   "hold": 2.0,
+   "pause": 0
+  },
+  {
+   "id": "d1",
+   "by": "duck",
+   "say": "I am up here!",
+   "pause": 0.1
+  },
+  {
+   "id": "fall",
+   "hold": 1.7,
+   "pause": 0
+  },
+  {
+   "id": "n4",
+   "by": "narrator",
+   "say": "Boing! What a landing!",
+   "pause": 0.1,
+   "speed": 0.95
+  },
+  {
+   "id": "w3",
+   "by": "wibbo",
+   "say": "Again! Again!",
+   "pause": 0.45
+  },
+  {
+   "id": "out",
+   "hold": 1.7,
+   "pause": 0
+  }
+ ],
+ "music": [
+  [
+   0,
+   "party"
+  ],
+  [
+   "launch",
+   "tense"
+  ],
+  [
+   "fall",
+   "party"
+  ]
+ ],
+ "caps": [
+  {
+   "at": [
+    "c1",
+    0
+   ],
+   "text": "1",
+   "x": 400,
+   "y": 300,
+   "size": 300,
+   "until": "c2"
+  },
+  {
+   "at": [
+    "c2",
+    0
+   ],
+   "text": "2",
+   "x": 400,
+   "y": 300,
+   "size": 300,
+   "until": "c3"
+  },
+  {
+   "at": [
+    "c3",
+    0
+   ],
+   "text": "3",
+   "x": 400,
+   "y": 300,
+   "size": 300,
+   "until": "c4"
+  },
+  {
+   "at": [
+    "c4",
+    0
+   ],
+   "text": "4",
+   "x": 400,
+   "y": 300,
+   "size": 300,
+   "until": "c5"
+  },
+  {
+   "at": [
+    "c5",
+    0
+   ],
+   "text": "5",
+   "x": 400,
+   "y": 300,
+   "size": 330,
+   "until": "n3"
+  },
+  {
+   "at": [
+    "think",
+    0
+   ],
+   "text": "?",
+   "x": 420,
+   "y": 300,
+   "size": 300,
+   "until": "d1"
+  }
+ ],
+ "tail": 0
+}
