@@ -53,6 +53,8 @@ if S == "door":
     if n == 2: put(fx, purr(1.9), a("clue"), .75)
     if n == 3: put(fx, filt(noise(2.2), [300, 1500], "band") * (.5 + .5 * np.sin(2 * np.pi * .8 * tt(2.2))) * fade(2.2, .4, .6), a("clue"), .14); [put(fx, glock(m, 1), a("clue", .2 + .2 * i), .08) for i, m in enumerate((96, 93, 98, 91))]
     if n == 5: put(fx, shrink()[::-1], 1.0, .10); [put(fx, giggle(p), a("clue", .1 + .13 * i), .14) for i, p in enumerate((900, 1050, 950, 1150, 1000, 1250, 1100, 900))]; put(fx, shrink(), o + .9, .10)
+if S == "teaser":
+    put(fx, boing(330, .4), .02, .2); put(fx, slam(), a("b", -.1), .4); put(fx, whoosh(.9, 300, 2600), a("c", -.1), .22); put(fx, splash(), a("d", -.05), .5); chime(a("d", .1), (72, 76, 79, 84, 88), .1, .07); chime(a("e", -.05), (72, 79, 84, 88), .1); put(fx, whoosh(1.2, 200, 2600), a("e", .9), .2)
 if S == "jelly":
     HH = (.7, 1.05, 1.4, 1.8, 2.5); put(fx, jelly(110), .6, .5); [(put(fx, boing(200 + 50 * i, .4), a(f"c{i+1}", -.02), .22), put(fx, jelly(150 - 8 * i), a(f"c{i+1}", .60 + .1 * i), .42)) for i in range(5)]
     put(fx, inflate(), a("launch", -.1), .14); put(fx, slam(), a("launch", .55), .3); put(fx, whoosh(1.0, 400, 3600), a("launch", .55), .3); put(fx, sweep(500 + 1500 * tt(.9)) * fade(.9, .02, .5), a("launch", .55), .05); put(fx, sweep(1900 - 1500 * tt(.75) / .75) * fade(.75, .1, .05), a("fall", .1), .07); [put(fx, jelly(f), a("fall", q), g) for f, q, g in ((95, .85, .6), (130, 1.42, .4), (150, 1.9, .25))]; [put(fx, jelly(150 + 12 * (i % 3)), a("w3", .81 + .62 * i), .26) for i in range(4)]

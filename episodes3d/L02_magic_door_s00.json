@@ -1,0 +1,50 @@
+{
+ "id": "L02_magic_door_s00",
+ "beats": [
+  {
+   "id": "a",
+   "by": "narrator",
+   "say": "Wobbly jelly!",
+   "pause": 0.15,
+   "speed": 1.0
+  },
+  {
+   "id": "b",
+   "by": "narrator",
+   "say": "A giant kitty!",
+   "pause": 0.35,
+   "speed": 1.0
+  },
+  {
+   "id": "c",
+   "by": "narrator",
+   "say": "Run, Wibbo, run!",
+   "pause": 0.35,
+   "speed": 1.0
+  },
+  {
+   "id": "d",
+   "by": "narrator",
+   "say": "And a rainbow explosion!",
+   "pause": 0.35,
+   "speed": 1.0
+  },
+  {
+   "id": "e",
+   "by": "narrator",
+   "say": "What's behind the magic door? Let's go!",
+   "pause": 0.4,
+   "speed": 1.0
+  }
+ ],
+ "tail": 0.55,
+ "music": [
+  [
+   0,
+   "party"
+  ]
+ ],
+ "caps": [],
+ "scene": "teaser",
+ "opt": {}
+}
